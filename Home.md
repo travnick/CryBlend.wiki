@@ -1,3 +1,3 @@
 Welcome to the CryBlend wiki!
 
-* [Information for developers](wiki/development)
+* [Information for developers](wiki/Information-for-developers)
