@@ -1,4 +1,4 @@
 Welcome to the CryBlend wiki!
 
-* [Informations for users](wiki/Information-for-users)
-* [Informations for developers](wiki/Information-for-developers)
+* [Information for users](wiki/Information-for-users)
+* [Information for developers](wiki/Information-for-developers)
