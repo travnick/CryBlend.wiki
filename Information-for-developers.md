@@ -1,1 +1,1 @@
-* [dae file format](development/dae-format)
+* [dae file format](dae-file-format)
