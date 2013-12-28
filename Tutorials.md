@@ -1,0 +1,1 @@
+* [cryblend 3.1 and up tutorials](http://www.crydev.net/viewtopic.php?f=315&t=89679)
