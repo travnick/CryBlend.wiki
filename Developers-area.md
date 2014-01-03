@@ -1,6 +1,6 @@
 ### General
 * [repository rules](repository-rules)
-* [version number rules](verions-rules)
+* [version number rules](version-rules)
 
 ### Blender specific
 * [blender api](http://www.blender.org/documentation/blender_python_api_2_69_7/)
