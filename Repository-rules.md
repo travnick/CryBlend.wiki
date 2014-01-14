@@ -6,4 +6,4 @@ To make life easier you can use [git-flow plugin](https://github.com/nvie/gitflo
 
 Always add a reference to issue you are working at in commit message.
 E.g.
-> #1 By brand new feature
+> \#1 By brand new feature
