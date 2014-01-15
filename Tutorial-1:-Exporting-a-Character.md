@@ -4,7 +4,7 @@ This tutorial will cover the creation and export of a simple human character wit
 
 What You Will Need:
 
-1.) Please follow the below link to download the latest version of CryBlend if you don't have it already.  For this tutorial we will be using version 4.12.1.
+1.) Please follow the below link to download the latest version of CryBlend if you don't have it already.  For this tutorial we will be using version 4.12.1.  
 [CryBlend v4.12.1](https://github.com/travnick/CryBlend/releases/tag/4.12.1)
 
 2.)
