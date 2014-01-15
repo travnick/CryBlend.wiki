@@ -6,7 +6,7 @@ What You Will Need:
 
 1.) Please follow the below link to download the latest version of CryBlend if you don't have it already.  For this tutorial we will be using version 4.12.1.
 
-[Get CryBlend](https://github.com/travnick/CryBlend/releases/tag/4.12.1)
+[Get CryBlend](https://github.com/travnick/CryBlend/archive/4.12.1.zip)
 
 2.) Next you will need Blender 2.65.  You should be able to use any version 2.65 through 2.68 but I will be using Blender 2.65 for this tutorial.  You can download Blender 2.65 below.
 
