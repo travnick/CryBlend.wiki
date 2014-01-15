@@ -22,6 +22,3 @@ What You Will Need:
 
 An Overview of the Process:
 
-![Image](https://f.cloud.github.com/assets/6201009/1893150/539c94b8-7a72-11e3-8f9e-d40d75ade493.png)https://f.cloud.github.com/assets/6201009/1893150/539c94b8-7a72-11e3-8f9e-d40d75ade493.png
-
-x
