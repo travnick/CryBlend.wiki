@@ -20,3 +20,8 @@ What You Will Need:
 
 [Get CryEngine 3.4.5](http://www.crydev.net/dm_eds/files/General_Downloads/CryENGINE_PC_v3_4_5_6666_freesdk.zip)
 
+An Overview of the Process:
+
+C:\Users\Dan\Pictures\!!!Tutorials\Layout1.jpg
+
+x
