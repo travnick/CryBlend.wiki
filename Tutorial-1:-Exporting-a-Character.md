@@ -8,4 +8,15 @@ What You Will Need:
 
 [Get CryBlend](https://github.com/travnick/CryBlend/releases/tag/4.12.1)
 
-2.)
+2.) Next you will need Blender 2.65.  You should be able to use any version 2.65 through 2.68 but I will be using Blender 2.65 for this tutorial.  You can download Blender 2.65 below.
+
+[Get Blender](http://download.blender.org/release/Blender2.65/)
+
+3.) For this particular tutorial we will be using MakeHuman.  MakeHuman is a program that specializes in creating realistic and anatomically correct human models.  We will be using it to generate the mesh and armature for our character.  Download MakeHuman 1.0 alpha 7 below.
+
+[Get MakeHuman](http://www.makehuman.org/content/download.html)
+
+4.) This tutorial will be using CryEngine 3.4.5.  Please use this version of CryEngine for the best results.  CryEngine 3.5 should **not** be used as it contains several bugs which will cause errors with character export.
+
+[Get CryEngine 3.4.5](http://www.crydev.net/dm_eds/files/General_Downloads/CryENGINE_PC_v3_4_5_6666_freesdk.zip)
+
