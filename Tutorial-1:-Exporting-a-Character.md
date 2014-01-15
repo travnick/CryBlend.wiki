@@ -1,8 +1,8 @@
-Introduction:
+**Introduction:**
 
 This tutorial will cover the creation and export of a simple human character with 2 basic animations.  Character export is a very particular process in CryBlend and if you are not careful you will most likely encounter an error.  With characters it is best to move a little bit slower and double check that everything is correct before moving on.
 
-What You Will Need:
+**What You Will Need:**
 
 1.) Please follow the below link to download the latest version of CryBlend if you don't have it already.  For this tutorial we will be using version 4.12.1.
 
@@ -20,5 +20,6 @@ What You Will Need:
 
 [Get CryEngine 3.4.5](http://www.crydev.net/dm_eds/files/General_Downloads/CryENGINE_PC_v3_4_5_6666_freesdk.zip)
 
-An Overview of the Process:
+**An Overview of the Process:**
+
 ![Overview](https://f.cloud.github.com/assets/6201009/1918119/e692ff70-7db3-11e3-8baf-1a8dc7a775fa.jpg)
