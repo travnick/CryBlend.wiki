@@ -22,9 +22,13 @@ This tutorial will cover the creation and export of a simple human character wit
 
 [Get CryEngine 3.4.5](http://www.crydev.net/dm_eds/files/General_Downloads/CryENGINE_PC_v3_4_5_6666_freesdk.zip)
 
+***
+
 **An Overview of the Process:**
 
 ![Overview](https://f.cloud.github.com/assets/6201009/1918191/21824d36-7db7-11e3-8c7a-1606aedbaac7.jpg)
+
+***
 
 **Step 1 - Creating Your Character:**
 
