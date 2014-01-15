@@ -22,6 +22,12 @@ This tutorial will cover the creation and export of a simple human character wit
 
 **An Overview of the Process:**
 
-
 ![Overview](https://f.cloud.github.com/assets/6201009/1918119/e692ff70-7db3-11e3-8baf-1a8dc7a775fa.jpg)
 
+**Step 1 - Creating Your Character:**
+
+Let's jump right in.  The first thing we need to do is create a character.  Let's begin by opening MakeHuman.  For convenience, place MakeHuman, Blender, and CryEngine as shortcuts on your desktop.
+
+When MakeHuman loads up, you should see a base character displayed and a tool bar on the left of the screen.  At the top of the tool bar you should see a slider which reads gender.  For simplicity, slide this to the far right or left to get a totally female or totally male character.  We won't worry about details.
+
+Next, we will need to export our character to Blender.  If you look to the top of the window, you will see a number of tabs.  You are most likely in 'Modeling --> Macro'.  To export your character, navigate to the tab 'Files --> Export'.
