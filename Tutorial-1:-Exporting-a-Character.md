@@ -14,7 +14,7 @@ What You Will Need:
 
 3.) For this particular tutorial we will be using MakeHuman.  MakeHuman is a program that specializes in creating realistic and anatomically correct human models.  We will be using it to generate the mesh and armature for our character.  Download MakeHuman 1.0 alpha 7 below.
 
-[Get MakeHuman](http://www.makehuman.org/content/download.html)
+[Get MakeHuman](http://www.makehuman.org/content/download_alpha_7.html)
 
 4.) This tutorial will be using CryEngine 3.4.5.  Please use this version of CryEngine for the best results.  CryEngine 3.5 should **not** be used as it contains several bugs which will cause errors with character export.
 
