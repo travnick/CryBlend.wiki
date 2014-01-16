@@ -71,6 +71,8 @@ Before we can import our character into Blender, we will need to enable the Make
 
 ![pic](https://f.cloud.github.com/assets/6201009/1928044/3057c514-7e72-11e3-8692-b9191567a0ed.jpg)
 
+![pic](https://f.cloud.github.com/assets/6201009/1928071/1912e310-7e73-11e3-9d53-066f468af253.jpg)
+
 ***
 
 **Step 3 - Preparing your Character for Export with CryBlend:**
