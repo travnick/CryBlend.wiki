@@ -34,11 +34,11 @@ This tutorial will cover the creation and export of a simple human character wit
 
 Let's jump right in.  The first thing we need to do is create a character.  Begin by opening MakeHuman.  For convenience, place MakeHuman, Blender, and CryEngine as shortcuts on your desktop.
 
-When MakeHuman loads up, you should see a base character displayed and a tool bar to the far left.  At the top of the tool bar you should see a slider which reads 'Gender'.  Slide this bar to the far left to get a totally female character or to the far right to get a totally male character.  We won't worry about details for now.
+When MakeHuman loads up, you should see a base character displayed and a tool bar to the far left entitled 'Main'.  At the top of the tool bar you should see a slider which reads 'Gender'.  Slide this bar to the far left to get a totally female character or to the far right to get a totally male character.  We won't worry about details for now.
 
 ![pic](https://f.cloud.github.com/assets/6201009/1927640/fa37a87e-7e61-11e3-84a1-1d88cb4ab873.jpg)
 
-Next, we need to export our character to Blender.  If you look to the top of the window, you will see a number of tabs (tabs are referred to in the following manner:  'menu --> submenu').  You are most likely in 'Modeling --> Macro'.  To export your character, navigate to the tab 'Files --> Export'.  On the left you should see a tool bar appear.  Make sure you select 'Blender Exchange (mhx)'.
+Next, we need to export our character to Blender.  If you look to the top of the window, you will see a number of tabs (tabs are referred to in the following manner:  'menu --> submenu').  At the moment, you are most likely under 'Modeling --> Macro'.  To export your character, navigate to the tab 'Files --> Export'.  On the left you should see a tool bar appear entitled 'Format'.  Make sure you select 'Blender Exchange (mhx)'.
 
 In the 'Options' pane on the right, select the following features (as seen in the below screenshot).  
 _Features:  'Version 2.5', 'Feet on ground', 'Use simple rig'._
