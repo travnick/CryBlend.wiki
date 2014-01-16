@@ -87,6 +87,16 @@ With your character file now loaded into Blender, you will want to save your sce
 
 **I. Repairing the Base Mesh:**
 
+![pic](https://f.cloud.github.com/assets/6201009/1928471/78153abc-7e81-11e3-8942-8537d346936f.jpg)
+
+![pic](https://f.cloud.github.com/assets/6201009/1928474/80c8bfd0-7e81-11e3-87fb-481aaad13c70.jpg)
+
+![pic](https://f.cloud.github.com/assets/6201009/1928475/86f68f40-7e81-11e3-8f09-03993e277193.jpg)
+
+![pic](https://f.cloud.github.com/assets/6201009/1928476/8d49bae8-7e81-11e3-9c64-3625826870c3.jpg)
+
+![pic](https://f.cloud.github.com/assets/6201009/1928477/9530dc0a-7e81-11e3-99cd-aa6e86d58103.jpg)
+
 **II. Setting up Materials and Textures:**
 
 **III. Correcting Weights:**
