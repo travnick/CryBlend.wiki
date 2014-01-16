@@ -65,17 +65,15 @@ Before we can import our character into Blender, we will need to enable the Make
 
 With the User Preferences window open, navigate to the 'Addons' tab.  In the search bar, type 'makehuman' and you should see the MakeHuman Importer appear on the right.  Check off the check box to the right of the MakeHuman Importer to enable it.  To save these settings so that the MakeHuman Importer will always be enabled when Blender is opened, press the button 'Save as Default' at the bottom of the window.  You may now close out of User Preferences.
 
-Now we are ready to import the MakeHuman character.
-
 ![pic](https://f.cloud.github.com/assets/6201009/1928098/0313ddb0-7e75-11e3-8a0e-76a884521402.jpg)
+
+Now we are ready to import the MakeHuman character.  At the top of the Blender Window, select 'File --> Import --> MakeHuman (.mhx)...' and after a short time you should see your character appear in the Blender scene.
 
 ![pic](https://f.cloud.github.com/assets/6201009/1928041/24a25c5c-7e72-11e3-92ed-be0519b50c1f.jpg)
 
 ![pic](https://f.cloud.github.com/assets/6201009/1928043/2a70371c-7e72-11e3-87c0-03dc142cc5ee.jpg)
 
 ![pic](https://f.cloud.github.com/assets/6201009/1928044/3057c514-7e72-11e3-8692-b9191567a0ed.jpg)
-
-![pic](https://f.cloud.github.com/assets/6201009/1928071/1912e310-7e73-11e3-9d53-066f468af253.jpg)
 
 ***
 
