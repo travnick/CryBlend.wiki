@@ -46,3 +46,9 @@ _Features:  'Version 2.5', 'Feet on ground', 'Use simple rig'._
 To export your character, type a name in the box available such as 'character' and press 'Export' to export the .mhx file.
 
 ![pic](https://f.cloud.github.com/assets/6201009/1927666/1eb0e03e-7e63-11e3-8171-8ccd0f2c624f.jpg)
+
+The next step is to navigate to the directory of your exported character.  Your export should be located where ever you chose your 'makehuman' directory to go when you first installed the program.  If you do not know where your 'export' folder is, you may search for it.  On Windows, you can do this by going to the 'Start Menu' and typing 'makehuman' into the search folder.  Your exports should be located under a folder called 'export' which is located in the 'makehuman' directory.
+
+After you have found the 'MakeHuman', I recommend
+
+![pic](https://f.cloud.github.com/assets/6201009/1927731/47de240a-7e66-11e3-877e-682f6a1001e1.jpg)
