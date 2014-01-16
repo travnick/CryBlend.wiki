@@ -85,7 +85,7 @@ With your character file now loaded into Blender, you will want to save your sce
 
 **Step 3 - Preparing your Character for Export with CryBlend:**
 
-**I. Repairing the Base Mesh:**
+**I. Mesh Cleanup:**
 
 ![pic](https://f.cloud.github.com/assets/6201009/1928471/78153abc-7e81-11e3-8942-8537d346936f.jpg)
 
@@ -99,4 +99,4 @@ With your character file now loaded into Blender, you will want to save your sce
 
 **II. Setting up Materials and Textures:**
 
-**III. Correcting Weights:**
+**III. Weight Correction:**
