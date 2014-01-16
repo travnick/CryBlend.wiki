@@ -51,7 +51,7 @@ The next step is to navigate to the directory of your exported character.  Your 
 
 After you have found the 'export' folder, I recommend making a desktop shortcut to this folder for ease of access.  This step is not necessary, but useful if you need to delete/check files.  To make a desktop shortcut, right click on the 'export' folder and select 'Create shortcut'.  Click and drag the created shortcut to the desktop.
 
-![pic](https://f.cloud.github.com/assets/6201009/1927731/47de240a-7e66-11e3-877e-682f6a1001e1.jpg)
+https://f.cloud.github.com/assets/6201009/1927929/322af7a2-7e6e-11e3-8808-12557bb4f98c.jpg
 
 ***
 
