@@ -59,7 +59,7 @@ After you have found the 'export' folder, I recommend making a desktop shortcut 
 
 Congratulations!  You have now created your character and are ready to move on to importing your character into Blender.  Start by opening Blender (here I will be using Blender 2.65).
 
-Before we can import our character into Blender, we will need to enable the Makehuman Importer.  To do this, at the top of the Blender window select 'File --> User Preferences'.  The User Preferences window should open up.
+Before we can import our character into Blender, we will need to enable the Makehuman Importer.  To do this, at the top of the Blender window select 'File --> User Preferences'.  The User Preferences window should open up.  Navigate to the tab
 
 ![pic](https://f.cloud.github.com/assets/6201009/1927824/4557b15c-7e6a-11e3-8566-44c83a8006f2.jpg)
 
