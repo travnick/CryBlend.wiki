@@ -63,7 +63,7 @@ Before we can import our character into Blender, we will need to enable the Make
 
 ![pic](https://f.cloud.github.com/assets/6201009/1927824/4557b15c-7e6a-11e3-8566-44c83a8006f2.jpg)
 
-![pic](https://f.cloud.github.com/assets/6201009/1927818/1a2bb35c-7e6a-11e3-8187-efe84b635cee.jpg)
+![pic](https://f.cloud.github.com/assets/6201009/1928098/0313ddb0-7e75-11e3-8a0e-76a884521402.jpg)
 
 ![pic](https://f.cloud.github.com/assets/6201009/1928041/24a25c5c-7e72-11e3-92ed-be0519b50c1f.jpg)
 
