@@ -49,7 +49,7 @@ To export your character, type a name in the box available such as 'character' a
 
 The next step is to navigate to the directory of your exported character.  Your export should be located under 'makehuman --> export'. Your 'makehuman' directory should be located wherever you chose to place it when you first installed the program.  If you do not know where your 'makehuman' folder is, you may search for it.  On Windows, you can do this by going to the 'Start Menu' and typing 'makehuman' into the search bar.  Your exports should be located under a folder called 'export' which is located in the 'makehuman' directory.
 
-After you have found the 'export' folder, I recommend making a desktop shortcut to this folder for ease of access.  This step is not necessary, but useful if you need to delete/check files.  To make a desktop shortcut, navigate up on folder to the 'makehuman' directory.  Right click on the 'export' folder and select 'Create shortcut'.  Once you create your shortcut, click and drag the shortcut to the desktop.
+After you have found the 'export' folder, I recommend making a desktop shortcut to this folder for ease of access.  This step is not necessary, but useful if you need to delete/check files.  To make a desktop shortcut, right click on the 'export' folder and select 'Create shortcut'.  Click and drag the created shortcut to the desktop.
 
 ![pic](https://f.cloud.github.com/assets/6201009/1927731/47de240a-7e66-11e3-877e-682f6a1001e1.jpg)
 
