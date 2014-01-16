@@ -99,4 +99,14 @@ With your character file now loaded into Blender, you will want to save your sce
 
 **II. Setting up Materials and Textures:**
 
+Changes:
+character__1__skin__physDefault
+character__2__mouth__physDefault
+character__3__eyes__physDefault
+character__4__brows__physDefault
+character__5__inviso__physDefault
+character__6__red__physDefault
+character__7__green__physDefault
+character__8__blue__physDefault
+
 **III. Weight Correction:**
