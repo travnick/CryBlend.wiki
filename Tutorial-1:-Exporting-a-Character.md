@@ -101,6 +101,26 @@ With your character file now loaded into Blender, you will want to save your sce
 
 Changes:
 
+![pic](https://f.cloud.github.com/assets/6201009/1928787/41e0ccbe-7e8a-11e3-98c8-6a48842cfa05.jpg)
+
+![pic](https://f.cloud.github.com/assets/6201009/1928790/48c65fda-7e8a-11e3-99e5-e74ee1e7aa3e.jpg)
+
+![pic](https://f.cloud.github.com/assets/6201009/1928791/4e14e56a-7e8a-11e3-983e-7ad5ce1d12e0.jpg)
+
+![pic](https://f.cloud.github.com/assets/6201009/1928792/52b586c4-7e8a-11e3-9240-db19eff57eec.jpg)
+
+![pic](https://f.cloud.github.com/assets/6201009/1928794/60141b00-7e8a-11e3-9ea2-182494d9f23b.jpg)
+
+![pic](https://f.cloud.github.com/assets/6201009/1928798/67f206d4-7e8a-11e3-856b-e0888f1747bb.jpg)
+
+![pic](https://f.cloud.github.com/assets/6201009/1928801/6e73b41c-7e8a-11e3-8c3c-d0196ed01b1c.jpg)
+
+![pic](https://f.cloud.github.com/assets/6201009/1928803/78bbf3b2-7e8a-11e3-8989-dcf681ec26e4.jpg)
+
+![pic](https://f.cloud.github.com/assets/6201009/1928805/7e6b85d4-7e8a-11e3-897e-f96e8fc9936c.jpg)
+
+![pic](https://f.cloud.github.com/assets/6201009/1928806/84118e16-7e8a-11e3-88af-5ce61d4c9e42.jpg)
+
 character__1__skin__physDefault  
 character__2__mouth__physDefault  
 character__3__eyes__physDefault  
