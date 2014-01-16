@@ -97,11 +97,22 @@ With your character file now loaded into Blender, you will want to save your sce
 
 ![pic](https://f.cloud.github.com/assets/6201009/1928477/9530dc0a-7e81-11e3-99cd-aa6e86d58103.jpg)
 
+***
+
 **II. Setting up Materials and Textures:**
+
+![pic](https://f.cloud.github.com/assets/6201009/1928787/41e0ccbe-7e8a-11e3-98c8-6a48842cfa05.jpg)
 
 Changes:
 
-![pic](https://f.cloud.github.com/assets/6201009/1928787/41e0ccbe-7e8a-11e3-98c8-6a48842cfa05.jpg)
+character__1__skin__physDefault  
+character__2__mouth__physDefault  
+character__3__eyes__physDefault  
+character__4__brows__physDefault  
+character__5__inviso__physDefault  
+character__6__red__physDefault  
+character__7__green__physDefault  
+character__8__blue__physDefault
 
 ![pic](https://f.cloud.github.com/assets/6201009/1928790/48c65fda-7e8a-11e3-99e5-e74ee1e7aa3e.jpg)
 
@@ -121,13 +132,6 @@ Changes:
 
 ![pic](https://f.cloud.github.com/assets/6201009/1928806/84118e16-7e8a-11e3-88af-5ce61d4c9e42.jpg)
 
-character__1__skin__physDefault  
-character__2__mouth__physDefault  
-character__3__eyes__physDefault  
-character__4__brows__physDefault  
-character__5__inviso__physDefault  
-character__6__red__physDefault  
-character__7__green__physDefault  
-character__8__blue__physDefault
+***
 
 **III. Weight Correction:**
