@@ -39,3 +39,5 @@ When MakeHuman loads up, you should see a base character displayed and a tool ba
 Next, we will need to export our character to Blender.  If you look to the top of the window, you will see a number of tabs.  You are most likely in 'Modeling --> Macro'.  To export your character, navigate to the tab 'Files --> Export'.
 
 ![pic](https://f.cloud.github.com/assets/6201009/1927640/fa37a87e-7e61-11e3-84a1-1d88cb4ab873.jpg)
+
+![pic](https://f.cloud.github.com/assets/6201009/1927666/1eb0e03e-7e63-11e3-8171-8ccd0f2c624f.jpg)
