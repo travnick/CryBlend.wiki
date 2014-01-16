@@ -24,7 +24,7 @@ This tutorial will cover the creation and export of a simple human character wit
 
 **Important!**
 
-Navigate to your CryEngine 3.4.5 folder and locate the 'Game' directory.  Enter this directory and create a new directory called 'Objects'.  _'Objects' is case sensitive_ so make sure it is capitalized!  Under this new directory, create a new directory called 'Blender'.  This is where we will export all of our Blender assets to.
+Navigate to your CryEngine 3.4.5 folder and locate the 'Game' directory.  Enter this directory and create a new directory called 'Objects'.  **'Objects' is case sensitive** so make sure it is capitalized!  Under this new directory, create a new directory called 'Blender'.  This is where we will export all of our Blender assets to.
 
 ***
 
