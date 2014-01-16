@@ -57,13 +57,19 @@ After you have found the 'export' folder, I recommend making a desktop shortcut 
 
 **Step 2 - Importing Your Character Into Blender:**
 
-Congratulations!  You have now created your character and are ready to move on to preparing your character for export to the CryEngine.  There are a couple of steps we need to perform before we can export our character.  We will start by opening Blender (here I will be using Blender 2.65).
+Congratulations!  You have now created your character and are ready to move on to importing your character into Blender.  Start by opening Blender (here I will be using Blender 2.65).
 
-Before we can import our character into Blender, we will need to enable the
+Before we can import our character into Blender, we will need to enable the '
 
 ![pic](https://f.cloud.github.com/assets/6201009/1927824/4557b15c-7e6a-11e3-8566-44c83a8006f2.jpg)
 
 ![pic](https://f.cloud.github.com/assets/6201009/1927818/1a2bb35c-7e6a-11e3-8187-efe84b635cee.jpg)
+
+![pic](https://f.cloud.github.com/assets/6201009/1928041/24a25c5c-7e72-11e3-92ed-be0519b50c1f.jpg)
+
+![pic](https://f.cloud.github.com/assets/6201009/1928043/2a70371c-7e72-11e3-87c0-03dc142cc5ee.jpg)
+
+![pic](https://f.cloud.github.com/assets/6201009/1928044/3057c514-7e72-11e3-8692-b9191567a0ed.jpg)
 
 ***
 
