@@ -22,7 +22,7 @@ This tutorial will cover the creation and export of a simple human character wit
 
 [Get CryEngine 3.4.5](http://www.crydev.net/dm_eds/files/General_Downloads/CryENGINE_PC_v3_4_5_6666_freesdk.zip)
 
-**Navigate to your CryEngine 3.4.5 folder and locate the 'Game' directory.  Enter this directory and create a new directory called 'Objects'.  Under this new directory, create a new directory called 'Blender'.  This is where we will export all of our Blender assets to.**
+**Important:** Navigate to your CryEngine 3.4.5 folder and locate the 'Game' directory.  Enter this directory and create a new directory called 'Objects'.  Under this new directory, create a new directory called 'Blender'.  This is where we will export all of our Blender assets to.
 
 ***
 
