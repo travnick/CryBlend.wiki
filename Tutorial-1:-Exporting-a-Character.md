@@ -67,9 +67,11 @@ With the User Preferences window open, navigate to the 'Addons' tab.  In the sea
 
 ![pic](https://f.cloud.github.com/assets/6201009/1928098/0313ddb0-7e75-11e3-8a0e-76a884521402.jpg)
 
-Now we are ready to import the MakeHuman character.  At the top of the Blender Window, select 'File --> Import --> MakeHuman (.mhx)...' and after a short time you should see your character appear in the Blender scene.
+Now we are ready to import the MakeHuman character.  At the top of the Blender Window, select 'File --> Import --> MakeHuman (.mhx)...' and navigate to the location of your character that we found earlier, under 'makehuman --> export'.  Once you have selected your file press the <ENTER> key or the button which reads 'Import' to continue.  Your character should appear in the Blender scene after a short time.
 
 ![pic](https://f.cloud.github.com/assets/6201009/1928041/24a25c5c-7e72-11e3-92ed-be0519b50c1f.jpg)
+
+
 
 ![pic](https://f.cloud.github.com/assets/6201009/1928043/2a70371c-7e72-11e3-87c0-03dc142cc5ee.jpg)
 
