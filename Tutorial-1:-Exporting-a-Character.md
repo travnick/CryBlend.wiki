@@ -71,11 +71,11 @@ Now we are ready to import the MakeHuman character.  At the top of the Blender W
 
 ![pic](https://f.cloud.github.com/assets/6201009/1928041/24a25c5c-7e72-11e3-92ed-be0519b50c1f.jpg)
 
-
-
 ![pic](https://f.cloud.github.com/assets/6201009/1928043/2a70371c-7e72-11e3-87c0-03dc142cc5ee.jpg)
 
-![pic](https://f.cloud.github.com/assets/6201009/1928044/3057c514-7e72-11e3-8692-b9191567a0ed.jpg)
+With your character file now loaded into Blender, you will want to save your scene.  At the top of the Blender window, navigate to 'File --> Save' and name your .blend file 'character'.
+
+![pic](https://f.cloud.github.com/assets/6201009/1928205/7f30327e-7e78-11e3-95d2-01e477f70deb.jpg)
 
 ***
 
