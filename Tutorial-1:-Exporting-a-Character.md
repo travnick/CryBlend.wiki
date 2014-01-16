@@ -53,5 +53,12 @@ After you have found the 'export' folder, I recommend making a desktop shortcut 
 
 ![pic](https://f.cloud.github.com/assets/6201009/1927731/47de240a-7e66-11e3-877e-682f6a1001e1.jpg)
 
+***
+
 **Step 2 - Preparing your Character for Export with CryBlend:**
 
+Congratulations!  You have now created your character and are ready to move on to preparing your character for export to the CryEngine.  There are a couple of steps we need to perform before we can export our character.  We will start by opening Blender (here I will be using Blender 2.65).
+
+Before we can import our character into Blender, we will need to enable the
+
+![pic](https://f.cloud.github.com/assets/6201009/1927818/1a2bb35c-7e6a-11e3-8187-efe84b635cee.jpg)
