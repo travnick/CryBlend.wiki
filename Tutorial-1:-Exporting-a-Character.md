@@ -22,7 +22,7 @@ This tutorial will cover the creation and export of a simple human character wit
 
 [Get CryEngine 3.4.5](http://www.crydev.net/dm_eds/files/General_Downloads/CryENGINE_PC_v3_4_5_6666_freesdk.zip)
 
-**Important:** Navigate to your CryEngine 3.4.5 folder and locate the 'Game' directory.  Enter this directory and create a new directory called 'Objects'.  Under this new directory, create a new directory called 'Blender'.  This is where we will export all of our Blender assets to.
+**Important:** Navigate to your CryEngine 3.4.5 folder and locate the 'Game' directory.  Enter this directory and create a new directory called 'Objects'.  **'Objects' is case sensitive** so make sure it is capitalized!Under this new directory, create a new directory called 'Blender'.  This is where we will export all of our Blender assets to.
 
 ***
 
@@ -75,7 +75,7 @@ Now we are ready to import the MakeHuman character.  At the top of the Blender W
 
 ![pic](https://f.cloud.github.com/assets/6201009/1928043/2a70371c-7e72-11e3-87c0-03dc142cc5ee.jpg)
 
-With your character file now loaded into Blender, you will want to save your scene.  At the top of the Blender window, navigate to 'File --> Save' and name your .blend file 'character'.
+With your character file now loaded into Blender, you will want to save your scene.  At the top of the Blender window, navigate to 'File --> Save' and name your .blend file 'character'.  Navigate to the directory 'CryEngine3.4.5 --> Game --> Objects --> Blender', which we created at the start of the tutorial.  If you haven't already made the directories 'Objects --> Blender', do so now.  **'Objects' is case sensitive** so make sure it is capitalized!
 
 ![pic](https://f.cloud.github.com/assets/6201009/1928205/7f30327e-7e78-11e3-95d2-01e477f70deb.jpg)
 
