@@ -41,7 +41,7 @@ When MakeHuman loads up, you should see a base character displayed and a tool ba
 Next, we will need to export our character to Blender.  If you look to the top of the window, you will see a number of tabs.  You are most likely in 'Modeling --> Macro'.  To export your character, navigate to the tab 'Files --> Export'.  On the left you should see a tool bar appear.  Make sure you select 'Blender Exchange (mhx)'.
 
 In the 'Options' pane on the right select the following features (as seen in the below screenshot).  
-**Features:  'Version 2.5', 'Feet on ground', 'Use simple rig'.**
+_Features:  'Version 2.5', 'Feet on ground', 'Use simple rig'._
 
 To export your character, type a name in the box available such as 'character' and press 'Export' to export the .mhx file.
 
