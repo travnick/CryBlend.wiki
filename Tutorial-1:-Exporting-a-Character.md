@@ -136,7 +136,7 @@ character__8__blue__physDefault
 
 **III. Weight Correction:**
 
-https://f.cloud.github.com/assets/6201009/1936528/2dc33306-7f0d-11e3-8a97-745c0a18ef30.jpg
+![pic](https://f.cloud.github.com/assets/6201009/1936528/2dc33306-7f0d-11e3-8a97-745c0a18ef30.jpg)
 
 **Step 4 - Exporting Your Character With CryBlend:**
 
