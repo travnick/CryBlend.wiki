@@ -27,6 +27,7 @@ This tutorial would not be possible without the dedication and support of fellow
 **What You Will Need:**
 
 Warning: Make sure you get these exact versions or results may not be as expected!
+
 1.) Download Blender 2.69  
 2.) Download CryEngine 3.4.5  
 3.) Download CryBlend 4.12.2.dev by Stardidi  
