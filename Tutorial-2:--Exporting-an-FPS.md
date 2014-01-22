@@ -8,6 +8,8 @@ This tutorial will cover the creation and export of a simple FPS weapon and acco
 
 This tutorial would not be possible without the dedication and support of fellow coworker Stardidi.  Stardidi is an amazingly talented programmer on the CryBlend team and is currently tackling the issue of character export and animation.
 
+***
+
 **Contents:**
 
 01 - Directory setup.  
