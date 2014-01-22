@@ -32,7 +32,7 @@ _Warning: Make sure you get these exact versions or results may not be as expect
 
 1.) Download Blender 2.69  
 2.) Download CryEngine 3.4.5  
-3.) Download CryBlend 4.12.2.dev by Stardidi_...to be provided..._
+3.) Download CryBlend 4.12.2.dev by Stardidi_...to be provided..._  
 4.) Download MakeHuman 1.0 alpha 7  
 5.) Download the example files_...to be provided..._
 
