@@ -4,16 +4,16 @@ This tutorial will cover the creation and export of a simple FPS weapon with acc
 
 Contents:
 
-(01) Directory setup.
-(02) Modeling the FPS Weapon.
-(03) Setting up the Weapon Bones.
-(04) Modeling the FP arms.
-(05) Rigging and Skinning the FP arms.
-(07) Assigning Materials.
-(08) Unwrapping and Texturing Your Meshes.
-(09) Preparing for Export.
-(10) Exporting Your FPS with CryBlend.
-(11) Adjusting File References.
+(01) Directory setup.  
+(02) Modeling the FPS Weapon.  
+(03) Setting up the Weapon Bones.  
+(04) Modeling the FP arms.  
+(05) Rigging and Skinning the FP arms.  
+(07) Assigning Materials.  
+(08) Unwrapping and Texturing Your Meshes.  
+(09) Preparing for Export.  
+(10) Exporting Your FPS with CryBlend.  
+(11) Adjusting File References.  
 (12) Implementing Your FPS in CryEngine
 
 ***
