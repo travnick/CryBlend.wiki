@@ -2,7 +2,13 @@
 
 This tutorial will cover the creation and export of a simple FPS weapon with accompanying FP arms.  This is a project that can be broken into several key components addressed in the lines to follow.
 
-Contents:
+***
+
+**Acknowledgements**
+
+This tutorial would not be possible without the dedication and support of fellow coworker Stardidi.  Stardidi is an amazingly talented programmer on the CryBlend team and is currently tackling the issue of character export and animation.
+
+**Contents:**
 
 01 - Directory setup.  
 02 - Modeling the FPS Weapon.  
@@ -20,18 +26,13 @@ Contents:
 
 **What You Will Need:**
 
-1.) Please follow the below link to download the latest version of CryBlend if you don't have it already.  For this tutorial we will be using version 4.12.1.
+Warning: Make sure you get these exact versions or results may not be as expected!
+1.) Download Blender 2.69
+2.) Download CryEngine 3.4.5
+3.) Download CryBlend 4.12.2.dev by Stardidi
+4.) Download MakeHuman 1.0 alpha 7
+5.) Download the example files...to be provided...
 
-[Get CryBlend v4.12.1](https://github.com/travnick/CryBlend/archive/4.12.1.zip)
+***
 
-2.) Next you will need Blender 2.65.  You should be able to use any version 2.65 through 2.68 but I will be using Blender 2.65 for this tutorial.  You can download Blender 2.65 below.
-
-[Get Blender 2.65](http://download.blender.org/release/Blender2.65/)
-
-3.) For this particular tutorial we will be using MakeHuman.  MakeHuman is a program that specializes in creating realistic and anatomically correct human models.  We will be using it to generate the mesh and armature for our character.  Download MakeHuman 1.0 alpha 7 below.
-
-[Get MakeHuman 1.0 alpha 7](http://www.makehuman.org/content/download_alpha_7.html)
-
-4.) This tutorial will be using CryEngine 3.4.5.  Please use this version of CryEngine for the best results.  CryEngine 3.5 should **not** be used as it contains several bugs which will cause errors with character export.
-
-[Get CryEngine 3.4.5](http://www.crydev.net/dm_eds/files/General_Downloads/CryENGINE_PC_v3_4_5_6666_freesdk.zip)
+Directory Setup:
