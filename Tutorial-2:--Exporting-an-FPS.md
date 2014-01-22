@@ -1,6 +1,6 @@
 **Introduction:**
 
-This tutorial will cover the creation and export of a simple FPS weapon with accompanying FP arms.  This is a project that can be broken into several key components addressed in the lines to follow.
+This tutorial will cover the creation and export of a simple FPS weapon with accompanying FP arms.  We will address how to model, rig, and skin the weapon and FP arms so that they are compatible with the engine's built-in animations.  We will discuss how to go about exporting the weapon and FP arms separately.  Furthermore, we will take a look at the different files involved in the exporting process, their purpose, and how we can use them to our advantage.  This will be a fun one, so grab a cup of coffee and let's get to work!  :)
 
 ***
 
