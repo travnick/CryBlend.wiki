@@ -1,4 +1,5 @@
 ##### [Overview](Overview)
 ##### [Tutorial 1: Exporting a Character](https://github.com/travnick/CryBlend/wiki/Tutorial-1:-Exporting-a-Character)
+##### [Tutorial 2: Exporting an FPS](https://github.com/travnick/CryBlend/wiki/Tutorial-2:--Exporting-an-FPS)
 ##### [Tutorials](tutorials)
 ##### [Texture conversion to DDS](Converting-textures-to-dds)
