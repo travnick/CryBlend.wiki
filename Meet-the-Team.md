@@ -1,16 +1,19 @@
 ## Team Leader
 ### travnick
-[@crydev.net](http://www.crydev.net/memberlist.php?mode=viewprofile&u=756772)
+[@crydev.net](http://www.crydev.net/memberlist.php?mode=viewprofile&u=756772)  
+[@github.com](https://github.com/travnick)
 
 ![pic](https://f.cloud.github.com/assets/6201009/1992520/663d0914-84c1-11e3-8dfc-8314c14848cb.png)
 ## Co Leader
 ### Duo Oratar
-[@crydev.net](http://www.crydev.net/memberlist.php?mode=viewprofile&u=282345)
+[@crydev.net](http://www.crydev.net/memberlist.php?mode=viewprofile&u=282345)  
+[@github.com](https://github.com/DuoOratar)
 
 ![pic](https://f.cloud.github.com/assets/6201009/1992522/6d4568e6-84c1-11e3-817b-25d4c41d521b.png)
 ## Programmer
 ### stardidi
-[@crydev.net](http://www.crydev.net/memberlist.php?mode=viewprofile&u=733068)
+[@crydev.net](http://www.crydev.net/memberlist.php?mode=viewprofile&u=733068)  
+[@github.com](https://github.com/Stardidi)
 
 ![pic](https://f.cloud.github.com/assets/6201009/1992524/7557f03a-84c1-11e3-9c41-a2a8affe8f1a.png)
 ## Public Relations
