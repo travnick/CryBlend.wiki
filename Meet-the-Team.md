@@ -1,6 +1,5 @@
 ## Team Leader:
 ### travnick
-General:  
 [@crydev.net](http://www.crydev.net/memberlist.php?mode=viewprofile&u=756772)  
 [@github.com](https://github.com/travnick)  
 Projects:  
