@@ -1,5 +1,5 @@
 ## Team Leader
-### travnick  
+**travnick**  
 [@crydev.net](http://www.crydev.net/memberlist.php?mode=viewprofile&u=756772)
 
 ![pic](https://f.cloud.github.com/assets/6201009/1992520/663d0914-84c1-11e3-8dfc-8314c14848cb.png)
