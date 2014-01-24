@@ -1,6 +1,6 @@
-# Team Leader
+# travnick
 ![pic](https://f.cloud.github.com/assets/6201009/1992271/5a204d90-84b6-11e3-9f2a-1f68200e318a.jpg)  
-### travnick  
+**Team Leader **  
 [@crydev.net](http://www.crydev.net/memberlist.php?mode=viewprofile&u=756772)
 
 Duo Oratar  
