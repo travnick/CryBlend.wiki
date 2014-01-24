@@ -1,9 +1,9 @@
 ## Team Leader:
 ### travnick
 [@crydev.net](http://www.crydev.net/memberlist.php?mode=viewprofile&u=756772)  
-[@github.com](https://github.com/travnick)  
-**Projects:**
+[@github.com](https://github.com/travnick)
 
+**Projects:**  
 [Scamper](http://www.crydev.net/project_db.php?action=project_profile&team_id=7167&project_id=6937)
 
 ![pic](https://f.cloud.github.com/assets/6201009/1992520/663d0914-84c1-11e3-8dfc-8314c14848cb.png)
