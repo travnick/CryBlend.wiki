@@ -4,6 +4,8 @@ This tutorial will cover the creation and export of a simple FPS weapon and acco
 
 ![pic](https://f.cloud.github.com/assets/6201009/1992122/b0ab5452-84b1-11e3-8640-d0447949f53c.jpg)
 
+![pic](https://f.cloud.github.com/assets/6201009/2062360/49ef52e8-8c88-11e3-92e2-dfbe2380cf22.jpg)
+
 ***
 
 **Acknowledgements**
