@@ -4,7 +4,7 @@
 ##### [Programs]()
 ##### [Setting Up the Asset Pipeline](Setting Up the Asset Pipeline)
 Static:
-##### [Tutorial 1: Static Object]() - In Progress
+##### [Tutorial 1: Static Object](Exporting a Static Object) - In Progress
 ##### [Tutorial 2: LOD's Object]() - In Progress
 ##### [Tutorial 3: Breakable Object ]() - In Progress
 Animated:
