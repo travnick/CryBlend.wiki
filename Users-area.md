@@ -1,8 +1,8 @@
-##### [Meet the Team](https://github.com/travnick/CryBlend/wiki/Meet-the-Team)
-##### [Overview](Overview)
-##### [What's New?]()
-##### [Programs]()
-##### [Setting Up the Asset Pipeline](Setting Up the Asset Pipeline)
+##### [Meet the Team](https://github.com/travnick/CryBlend/wiki/Meet-the-Team) - Complete!
+##### [Overview](Overview) - Complete!
+##### [What's New?]() - In Progress
+##### [Programs]() - In Progress
+##### [Setting Up the Asset Pipeline](Setting Up the Asset Pipeline) - Complete!
 Static:
 ##### [Tutorial 1: Static Object](Exporting a Static Object) - Complete!
 ##### [Tutorial 2: LOD's Object]() - In Progress
