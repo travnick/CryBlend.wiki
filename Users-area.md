@@ -2,6 +2,7 @@
 ##### [Overview](Overview)
 ##### [What's New?]()
 ##### [Programs]()
+##### [Setting Up the Asset Pipeline](Setting Up the Asset Pipeline)
 Static:
 ##### [Tutorial 1: Static Object]() - In Progress
 ##### [Tutorial 2: LOD's Object]() - In Progress
