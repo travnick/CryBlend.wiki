@@ -8,5 +8,5 @@ A couple of things to keep in mind when creating your character:
 
 1.) Keep your character as low poly as possible.  Recommended: vertexCount < 10,000  
 2.) Use as minimal bones as possible.  Recommended: boneCount < 100  
-3.) ALWAYS name your character object and corresponding mesh and ALWAYS name your skeleton object and corresponding armature (It doesn't matter what you call them, but NEVER use spaces)!
+3.) ALWAYS name your character object and corresponding mesh and ALWAYS name your skeleton object and corresponding armature (It doesn't matter what you call them, but NEVER use spaces in names)!
 
