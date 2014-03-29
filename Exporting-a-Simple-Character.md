@@ -35,6 +35,17 @@ IMPORTANT: If you want your character to be realistically scaled in the CryEngin
 
 Once you have completed your mesh, you are ready for step 3.
 
-Step 3:  Create Your Character's Mesh.
+Step 3:  Create Your Character's Skeleton.
 
+Now you are ready to create the skeleton for your character.  Create the skeleton as you normally would but make sure you follow these ESSENTIAL rules:
 
+1.) Name ALL bones.  Be sure to NEVER use spaces or special characters in your bone names except for underscores.  CryBlend will not be able to read bone names with spaces or other special characters.
+
+All symbols are excluded including but not limited to:
+. or , or ' or " or ; or $ or & or ! or ( or )
+
+2.) You CAN use the following bone-naming scheme:  Bone000, Bone001, Bone002, Bone003
+But you CANNOT use the following bone-naming scheme: Bone, Bone001, Bone002, Bone003
+If you break this rule you will receive an **AttributionError**.
+
+3.)
