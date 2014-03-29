@@ -34,7 +34,7 @@ Add materials to your object and UV-unwrap it onto a texture as shown in the
 last tutorial, again I will be using a black image for simplicity and two
 materials named:
 
-board__1__intact__physDefault
+board__1__intact__physDefault  
 board__2__broken__physDefault
 
 The first material will be applied to the main object and the other to the
@@ -58,18 +58,18 @@ objects. Also do this for the main object.
 Export the .dae, run the resource compiler and do materials as shown in the
 previous tutorial, you should now have a folder containing the following:
 
-board.blend
-board.dae
+board.blend  
+board.dae  
 board.cgf
 
-board.mtl
-board.tif
+board.mtl  
+board.tif  
 board.dds
 
 and also possibly:
 
-board.blend1
-board.blend2
+board.blend1  
+board.blend2  
 board.dae.rcdone
 
 Create a new folder somewhere inside the CryEngine3\Game\Objects
