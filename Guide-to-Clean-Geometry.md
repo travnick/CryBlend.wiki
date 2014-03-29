@@ -8,7 +8,7 @@
 * **Quick Fix:**  The quick-and-dirty method to eliminate degenerate faces is to use the Shrink/Fatten tool with a small factor like .01.
 
 # 2.) Non-Manifold Geometry:
-* **Case 1:**  Faces that share the same edges and vertices (essentially two faces which share the same space).  
+* **Case 1:**  Lamina Faces - Faces that share the same edges and vertices (essentially two faces which share the same space).  
 **Case 2:**  Three or more faces share the same edge on an object  
 **Case 3:**  Two or more faces share the same vertex, yet they share no edge  
 **Case 4:**  Two or more adjacent faces have opposite normal directions  
