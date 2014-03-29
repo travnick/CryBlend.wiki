@@ -12,7 +12,7 @@
 **Case 2:**  Three or more faces share the same edge on an object  
 **Case 3:**  Two or more faces share the same vertex, but share no edge  
 **Case 4:**  Two or more adjacent faces have oppositely directed normals  
-**General:** Anything that isn't water tight (you can't pour water into it); this includes perimeter edges but you can ignore those cases.
+**General:** Anything that isn't water tight (you can't pour water into it); this includes perimeter edges but you can ignore these instances.
 
 * **How to Find:**  Use the Mesh Lint add-on.
 
