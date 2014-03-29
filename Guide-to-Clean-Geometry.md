@@ -1,5 +1,5 @@
 # 1.) Degenerate Faces:
-* Degenerate faces are faces in which 3 or more vertices of a face lie along the same line.  Degenerate faces have zero area because the area cannot be calculated for the face.
+* **Degenerate faces **are faces in which 3 or more vertices of a face lie along the same line.  Degenerate faces have zero area because the area cannot be calculated for the face.
 
 * **How to Find:**  To find degenerate faces, you can use the CryBlend tool 'Find Degenerate Faces' (use this tool in Object Mode with your object selected - it will select the degenerate faces and you can proceed to fix them.
 
@@ -8,11 +8,11 @@
 * **Quick Fix:**  The quick-and-dirty method to eliminate degenerate faces is to use the Shrink/Fatten tool with a small factor like .01.
 
 # 2.) Non-Manifold Geometry:
-* Case 1:  Faces that share the same edges and vertices (essentially two faces which share the same space).  
-Case 2:  Three or more faces share the same edge on an object  
-Case 3:  Two or more faces share the same vertex, yet they share no edge  
-Case 4:  Two or more adjacent faces have opposite normal directions  
-General: Anything that isn't water tight (you can't pour water into it); this includes perimeter edges but you can ignore those cases.
+* **Case 1:**  Faces that share the same edges and vertices (essentially two faces which share the same space).  
+**Case 2:**  Three or more faces share the same edge on an object  
+**Case 3:**  Two or more faces share the same vertex, yet they share no edge  
+**Case 4:**  Two or more adjacent faces have opposite normal directions  
+**General:** Anything that isn't water tight (you can't pour water into it); this includes perimeter edges but you can ignore those cases.
 
 * **How to Find:**  Use the Mesh Lint add-on.
 
