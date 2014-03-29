@@ -1,5 +1,5 @@
 # 1.) Degenerate Faces:
-* **Degenerate faces** are faces in which 3 or more vertices of a face lie along the same line.  Degenerate faces have zero area because the area cannot be calculated for the face.
+**Degenerate faces** are faces in which 3 or more vertices of a face lie along the same line.  Degenerate faces have zero area because the area cannot be calculated for the face.
 
 ![pic](https://cloud.githubusercontent.com/assets/6201009/2559219/1d5bf6f0-b771-11e3-8c8c-a7ffd0d13858.jpg)
 
@@ -10,7 +10,7 @@
 * **Quick Fix:**  The quick-and-dirty method to eliminate degenerate faces is to use the Shrink/Fatten tool with a small factor like .01.
 
 # 2.) Non-Manifold Geometry:
-* **Case 1:**  Lamina Faces - Faces that share the same edges and vertices (essentially two faces which share the same space).
+**Case 1:**  Lamina Faces - Faces that share the same edges and vertices (essentially two faces which share the same space).
 
 ![pic](https://cloud.githubusercontent.com/assets/6201009/2559218/1d4d87b4-b771-11e3-9fc2-e76355161c96.jpg)
 
@@ -32,7 +32,7 @@
 * **Quick Fix:**  If you intend to export your object using CryBlend to be used in the CryEngine, you will be able to export your object fine (generating only warnings about the non-manifold geometry), but the physics for your object may malfunction.  If you are exporting a character or soft-body it is recommended you perform the repairs, but if you are exporting a static object, the non-manifold geometry will only affect the physics calculations on the object.  Thus, it is possible to fix the physics issues by making the material physics for your object 'physNone', creating a simple-geometry proxy (avoiding non-manifold geometry), and adding material physics 'physProxyNoDraw' to your proxy mesh.  This will still generate non-manifold geometry warnings when exporting, but your physics should work fine (using the proxy instead of the mesh with non-manifold geometry).
 
 # 3.) Triangles:
-* **Triangles** aren't always a big deal but you should generally try to avoid them, using quads instead.  As a general rule, avoid triangles in deformable or soft-body meshes (like characters) at all costs; you don't have to worry if they are in a hard-body model like a gun as much.
+**Triangles** aren't always a big deal but you should generally try to avoid them, using quads instead.  As a general rule, avoid triangles in deformable or soft-body meshes (like characters) at all costs; you don't have to worry if they are in a hard-body model like a gun as much.
 
 * **How to Find:**  Use the Mesh Lint add-on.  If you don't have the add-on, you can find triangles in EDIT mode by deselecting all faces in your mesh and selecting 'Select --> Select Faces by Sides' and then in the 'Select Faces by Sides panel that appears in the toolbar at the left choose 3 for the number of sides.  This will select all 3-sided faces (or triangles).
 
