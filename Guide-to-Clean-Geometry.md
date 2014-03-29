@@ -8,10 +8,18 @@
 * **Quick Fix:**  The quick-and-dirty method to eliminate degenerate faces is to use the Shrink/Fatten tool with a small factor like .01.
 
 # 2.) Non-Manifold Geometry:
-* Faces that share the same edges and vertices (essentially two faces which share the same space).
-* Three or more faces share the same edge on an object
-* Two or more faces share the same vertex, yet they share no edge
-* Two or more adjacent faces have opposite normal directions
+* Case 1:  Faces that share the same edges and vertices (essentially two faces which share the same space).
+* Case 2: Three or more faces share the same edge on an object
+* Case 3:  Two or more faces share the same vertex, yet they share no edge
+* Case 4:  Two or more adjacent faces have opposite normal directions
+
+* **How to Find:**  Use the Mesh Lint add-on.
+
+* **How to Fix:**  If you have a lot of non-manifold geometry, it is not worth fixing them unless they generate noticeable issues.  If you have non-manifold geometry in a character or other soft-body model, it is recommended you fix the non-manifold geometry so it does not negatively affect deformations.
+* Case 1:  Select the overlapping face in EDIT mode.  With the face selected, press 'y' to separate the face and 'x' or <delete> to delete it.
+* Case 2:  In EDIT mode, delete the excess faces if you can so that no more than 2 faces share the same edge.  If you cannot delete the excess faces, you will need to reconstruct your mesh in this area.
+* Case 3:  In EDIT mode, grab the two vertices (one on each face) that need to be connected to connect the faces by an edge.  With these two vertices selected, press <alt> 'm' and choose 'At Center' to merge the vertices.  Now the faces should be connected by an edge instead of just one vertex.  If you cannot do this, you will need to reconstruct your mesh in this area.
+* Case 4:  Select one of the problem faces in EDIT mode and select 'Mesh --> Normals --> Flip Normals'.  It may be sufficient to select your entire mesh and press <ctrl> 'n' and <ctrl> <shift> 'n' to recalculate the inside and outside normals, but if you run into issues, just use the first solution which will always work.
 
 # 3.) Triangles:
 * Triangles aren't always a big deal but you should generally try to avoid them, using quads instead.  As a general rule, avoid triangles in deformable or soft-body meshes (like characters) at all costs; you don't have to worry if they are in a hard-body model like a gun as much.
