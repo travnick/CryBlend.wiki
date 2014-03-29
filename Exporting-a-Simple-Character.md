@@ -16,7 +16,7 @@ A couple of things to keep in mind when creating your character:
 
 For your character to export successfully and look as expected in the CryEngine you have to follow these steps very carefully!!!
 
-### Step 1:  Set up Your Project Folder:
+### Step 1:  Set up Your Project Folder.
 
 It is very important to keep organized when creating a character.  Characters are complicated and very easy to mess up.  For this reason, you'll want to create a folder for your project.
 
@@ -51,7 +51,7 @@ If you break this rule you will receive an **AttributionError**.
 
 **3.)** **All** bones must trace back to a single root bone and every bone must have a parent excluding the root bone.
 
-### Step 4:  Position Your Character and Skeleton Properly:
+### Step 4:  Position Your Character and Skeleton Properly.
 
 By this point you should have a complete character mesh and skeleton, but the character should **NOT** be parented to the skeleton; if the character is parented to the skeleton, un-parent it and delete all of the vertex groups on your character's mesh.
 
@@ -61,12 +61,22 @@ XXX
 
 Next, you will want to apply the transformations done to your mesh and skeleton.  With your character's mesh and skeleton selected, press <CTRL><A> and apply the Location, Rotation, and Scale.
 
-Now you can parent your mesh to your skeleton.  Choose whatever method you prefer.  For my character, I chose to parent the mesh to the armature using automatic weights.  WIth your character properly positioned you are ready to proceed to the next step.
+Now you can parent your mesh to your skeleton.  Choose whatever method you prefer.  For my character, I chose to parent the mesh to the armature using automatic weights.  With your character properly positioned you are ready to proceed to the next step.
 
-### Step 5:  Setting up Materials:
+### Step 5:  Setting up Materials.
 
 For this step, you really need to have an understanding of the CryBlend conventions for materials.  If you do not know the naming conventions, I recommend you read the following article on naming materials...
 
 XXX
 
-...
+...Select your character and navigate to the MATERIALS tab.  Add a new material for your character.  Since we are only exporting a simple character, we will only need one material.  If you choose to use multiple materials, simply follow the rules for naming materials and you will be fine.
+
+Name your newly created material according to convention.  I will name mine:
+
+char__1__mat__physDefault
+
+**IMPORTANT:**  Don't forget to use **DOUBLE** underscores in between components in your material name.  Also, make sure that you name your library name (the first part of the material name) exactly the same as your CryExportNode, which we will create later.  We're getting there, now let's move onto textures.
+
+Step 6:  Setting up Textures.
+
+x
