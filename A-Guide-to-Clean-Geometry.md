@@ -10,7 +10,7 @@ The Mesh Lint add-on locates bad geometry in the objects you model and even has 
 * Unapplied Scale
 
 **Resources:**  
-[Mesh Lint Add-On Tutorial](http://cgcookie.com/blender/2013/07/23/addon-mesh-lint/)  
+[Mesh Lint Add-On Tutorial](http://cgcookie.com/blender/2013/07/23/addon-mesh-lint/) - watch this tutorial for help with the download and add-on usage  
 [Download Mesh Lint Add-On](http://cgcookie.com/blender/2013/07/23/addon-mesh-lint/)
 ### 1.) Degenerate Faces:
 **Degenerate faces** are faces in which 3 or more vertices of a face lie along the same line.  Degenerate faces have zero area because the area cannot be calculated for the face.
