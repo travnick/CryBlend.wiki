@@ -1,6 +1,8 @@
 # 1.) Degenerate Faces:
 * **Degenerate faces** are faces in which 3 or more vertices of a face lie along the same line.  Degenerate faces have zero area because the area cannot be calculated for the face.
 
+![pic](http://www.hard-light.net/wiki/images/BlenderErrorHoles.jpg)
+
 * **How to Find:**  To find degenerate faces, you can use the CryBlend tool 'Find Degenerate Faces' (use this tool in OBJECT Mode with your object selected) - it will select the degenerate faces and you can proceed to fix them.
 
 * **How to Fix:**  The best way is to manually grab each vertex and move them in such a way that produces a nice clean face (a convex face with non-zero area).
