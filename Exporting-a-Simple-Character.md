@@ -10,7 +10,7 @@ A couple of things to keep in mind when creating your character:
 
 **2.)** Use as minimal bones as possible.  Recommended: boneCount < 100
 
-**3.)** **ALWAYS** name your character object and corresponding mesh AND your skeleton object and corresponding armature (it doesn't matter what you call them, but **NEVER** use spaces in names; use underscores instead)!
+**3.)** **ALWAYS** name your character's object **AND** skeleton (it doesn't matter what you call them, but **NEVER** use spaces in names; use underscores instead)!
 
 **4.)** Do **NOT** parent your character to your skeleton yet - the tutorial will address when to do this!!!
 
