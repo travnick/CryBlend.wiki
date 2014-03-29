@@ -10,6 +10,8 @@ Degenerate faces are faces in which 3 vertices of a face lie along the same line
 # Triangles:
 Triangles aren't always a big deal but you should generally try to avoid them, using quads instead.  As a general rule, avoid triangles in deformable or soft-body meshes (like characters) at all costs; you don't have to worry if they are in a hard-body model like a gun as much.
 
-How to Find:  I recommend the Mesh Lint addon.  This tool allows you to toggle the 'Triangles' option and press 'Select Mesh Lint', which will select all of the triangles in the selected geometry.  You can then proceed to fix them.  If you don't have the Mesh Lint addon, you can find
+**How to Find:**  I recommend the Mesh Lint addon.  This tool allows you to toggle the 'Triangles' option and press 'Select Mesh Lint', which will select all of the triangles in the selected geometry.  You can then proceed to fix them.  If you don't have the Mesh Lint addon, you can find
 
-How to Fix:  Use loop cuts, knife tool, or dissolving of edges to get two triangles next to each other.  You can then dissolve the edge connecting the triangles to create a quad.  Remember, two triangles make a quad.  If you only have one triangle to work with, try using loop cuts that end up at the triangle to develop the triangle into a quad.
+**How to Fix:**  Use loop cuts, knife tool, or dissolving of edges to get two triangles next to each other.  You can then dissolve the edge connecting the triangles to create a quad.  Remember, two triangles make a quad.  If you only have one triangle to work with, try using loop cuts that end up at the triangle to develop the triangle into a quad.
+
+**Quick Fix:**  This may or may not eliminate your triangles.  In EDIT mode, select your mesh and select 'Mesh --> Faces --> Tris to Quads'.  If this doesn't fix your problem, try some of the techniques recommended in the 'How To Fix' section above.
