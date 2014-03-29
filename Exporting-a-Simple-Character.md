@@ -41,11 +41,9 @@ Now you are ready to create the skeleton for your character.  Create the skeleto
 
 **1.)** Name **ALL** bones.  Be sure to **NEVER** use spaces or special characters in your bone names except for underscores.  CryBlend will not be able to read bone names with spaces or other special characters.
 
-**ALL** symbols are excluded including but not limited to:  
-**.** or **,** or **'** or **"** or **;** or **$** or **&** or **!** or **(** or **)**
-
 **2.)** You **CAN** use the following bone-naming scheme:  Bone000, Bone001, Bone002, Bone003  
-But you **CANNOT** use the following bone-naming scheme: Bone, Bone001, Bone002, Bone003  
+But you **CANNOT** use the following bone-naming scheme: Bone, Bone001, Bone002, Bone003
+
 If you break this rule you will receive an **AttributionError**.
 
 **3.)** 
