@@ -69,7 +69,7 @@ For this step, you really need to have an understanding of the CryBlend conventi
 
 XXX
 
-...Select your character and navigate to the MATERIALS tab.  Add a new material for your character.  Since we are only exporting a simple character, we will only need one material.  If you choose to use multiple materials, simply follow the rules for naming materials and you will be fine.
+...Select your character and navigate to the MATERIALS tab.  Add a new material for your character.  Since we are only exporting a simple character, we will only need one material.  If you choose to use multiple materials, simply follow the rules for naming multiple materials and you will be fine.
 
 Name your newly created material according to convention.  I will name mine:
 
