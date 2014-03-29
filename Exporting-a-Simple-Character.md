@@ -6,10 +6,10 @@ XXX
 
 A couple of things to keep in mind when creating your character:
 
-1.) Keep your character as low poly as possible.  Recommended: vertexCount < 10,000  
-2.) Use as minimal bones as possible.  Recommended: boneCount < 100  
-3.) **ALWAYS** name your character object and corresponding mesh AND your skeleton object and corresponding armature (it doesn't matter what you call them, but **NEVER** use spaces in names; use underscores instead)!
-4.) Do **NOT** parent your character to your skeleton yet - the tutorial will address when to do this!!!
+**1.)** Keep your character as low poly as possible.  Recommended: vertexCount < 10,000  
+**2.)** Use as minimal bones as possible.  Recommended: boneCount < 100  
+**3.)** **ALWAYS** name your character object and corresponding mesh AND your skeleton object and corresponding armature (it doesn't matter what you call them, but **NEVER** use spaces in names; use underscores instead)!
+**4.)** Do **NOT** parent your character to your skeleton yet - the tutorial will address when to do this!!!
 
 For your character to export successfully and look as expected in the CryEngine you have to follow these steps very carefully!!!
 
@@ -39,13 +39,13 @@ Step 3:  Create Your Character's Skeleton.
 
 Now you are ready to create the skeleton for your character.  Create the skeleton as you normally would but make sure you follow these **ESSENTIAL** rules:
 
-1.) Name **ALL** bones.  Be sure to **NEVER** use spaces or special characters in your bone names except for underscores.  CryBlend will not be able to read bone names with spaces or other special characters.
+**1.)** Name **ALL** bones.  Be sure to **NEVER** use spaces or special characters in your bone names except for underscores.  CryBlend will not be able to read bone names with spaces or other special characters.
 
 **ALL** symbols are excluded including but not limited to:  
 **.** or **,** or **'** or **"** or **;** or **$** or **&** or **!** or **(** or **)**
 
-2.) You **CAN** use the following bone-naming scheme:  Bone000, Bone001, Bone002, Bone003
+**2.)** You **CAN** use the following bone-naming scheme:  Bone000, Bone001, Bone002, Bone003
 But you **CANNOT** use the following bone-naming scheme: Bone, Bone001, Bone002, Bone003
 If you break this rule you will receive an **AttributionError**.
 
-3.)
+**3.)** 
