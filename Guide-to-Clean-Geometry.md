@@ -1,0 +1,13 @@
+# 1.) Degenerate Faces:
+Degenerate faces are faces in which 3 vertices of a face lie along the same line (see image 1).
+
+How to Find:  To find degenerate faces, you can use the CryBlend tool 'Find Degenerate Faces' (use this tool in Object Mode with your object selected - it will select the degenerate faces and you can proceed to fix them.
+
+How to Fix:  The best way is to move one of the problem vertices out of line with the others in the selected face.  The quick-and-dirty method to eliminate degenerate faces is to use the Shrink/Fatten tool with a small factor like .01.
+
+# Triangles:
+Triangles aren't always a big deal but you should generally try to avoid them, using quads instead.  As a general rule, avoid triangles in deformable or soft-body meshes (like characters) at all costs; you don't have to worry if they are in a hard-body model like a gun as much.
+
+How to Find:  I recommend the Mesh Lint addon.  This tool allows you to toggle the 'Triangles' option and press 'Select Mesh Lint', which will select all of the triangles in the selected geometry.  You can then proceed to fix them.  If you don't have the Mesh Lint addon, you can find
+
+How to Fix:  
