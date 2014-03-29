@@ -35,7 +35,7 @@ material from this object as well and give it material like this:
 objName__3__nodraw__physDefault. Enter sculpt mode with this object
 selected and use the sculpt brushes to distort the object into a damaged shape.
 
-![pic](https://cloud.githubusercontent.com/assets/6201009/2559622/b6fe53ea-b783-11e3-8075-2a3d2590df52.png)
+![pic](https://cloud.githubusercontent.com/assets/6201009/2559620/b6f98dc4-b783-11e3-85e5-a878004a42fe.png)
 
 You can also do this distortion in edit mode if you wish. Parent your skeleton
 object to your original object and select all the objects. Add them to a
