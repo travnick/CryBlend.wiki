@@ -55,5 +55,18 @@ If you break this rule you will receive an **AttributionError**.
 
 By this point you should have a complete character mesh and skeleton, but the character should **NOT** be parented to the skeleton; if the character is parented to the skeleton, un-parent it and delete all of the vertex groups on your character's mesh.
 
-You will want your character and skeleton's origins to be placed at the feet of your character.  To do this, move the 3D cursor to the center of the scene.  Do this by navigating to the OBJECT menu and choose 'Snap --> Cursor to Center'.  Select both your character and skeleton in OBJECT mode and move them so that the feet of the character are on top of the ground plane.  Finally, under the OBJECT menu, choose 'Transform --> Origin to 3D Cursor'.
+You will want your character and skeleton's origins to be placed at the feet of your character.  To do this, move the 3D cursor to the center of the scene.  Do this by navigating to the OBJECT menu and choose 'Snap --> Cursor to Center'.  Select both your character and skeleton in OBJECT mode and move them so that the feet of the character are on top of the ground plane.  Finally, under the OBJECT menu, choose 'Transform --> Origin to 3D Cursor'.  If you've done this correctly, you should see something similar to the image below...
 
+XXX
+
+Next, you will want to apply the transformations done to your mesh and skeleton.  With your character's mesh and skeleton selected, press <CTRL><A> and apply the Location, Rotation, and Scale.
+
+Now you can parent your mesh to your skeleton.  Choose whatever method you prefer.  For my character, I chose to parent the mesh to the armature using automatic weights.  WIth your character properly positioned you are ready to proceed to the next step.
+
+### Step 5:  Setting up Materials:
+
+For this step, you really need to have an understanding of the CryBlend conventions for materials.  If you do not know the naming conventions, I recommend you read the following article on naming materials...
+
+XXX
+
+...
