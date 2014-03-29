@@ -10,13 +10,15 @@
 * **Quick Fix:**  The quick-and-dirty method to eliminate degenerate faces is to use the Shrink/Fatten tool with a small factor like .01.
 
 # 2.) Non-Manifold Geometry:
-* **Case 1:**  Lamina Faces - Faces that share the same edges and vertices (essentially two faces which share the same space).  
+* **Case 1:**  Lamina Faces - Faces that share the same edges and vertices (essentially two faces which share the same space).
+
+![pic](https://cloud.githubusercontent.com/assets/6201009/2559218/1d4d87b4-b771-11e3-9fc2-e76355161c96.jpg)
+
 **Case 2:**  Three or more faces share the same edge on an object  
 **Case 3:**  Two or more faces share the same vertex, but share no edge  
 **Case 4:**  Two or more adjacent faces have oppositely directed normals  
 **General:** Anything that isn't water tight (you can't pour water into it); this includes perimeter edges but you can ignore these instances.
 
-![pic](https://cloud.githubusercontent.com/assets/6201009/2559218/1d4d87b4-b771-11e3-9fc2-e76355161c96.jpg)
 ![pic](http://img62.imageshack.us/img62/4604/09nonmanifoldfacesxy7.gif)
 
 * **How to Find:**  Use the Mesh Lint add-on.
