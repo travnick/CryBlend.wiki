@@ -1,5 +1,5 @@
 # 1.) Degenerate Faces:
-Degenerate faces are faces in which 3 vertices of a face lie along the same line (see image 1).
+Degenerate faces are faces in which 3 vertices of a face lie along the same line (see below).
 
 How to Find:  To find degenerate faces, you can use the CryBlend tool 'Find Degenerate Faces' (use this tool in Object Mode with your object selected - it will select the degenerate faces and you can proceed to fix them.
 
