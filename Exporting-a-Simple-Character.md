@@ -13,12 +13,28 @@ A couple of things to keep in mind when creating your character:
 
 For your character to export successfully and look as expected in the CryEngine you have to follow these steps very carefully!!!
 
-Step 1:  Create Your Character's Mesh.
+Step 1:  Set up Your Project Folder:
 
-Begin by modeling your character, however you choose.  Avoid bad geometry such as degenerate faces and non-manifold geometry.  If you run into problems with these bad geometries later on while exporting, see the following articles on how to identify and fix them...
+It is very important to keep organized when creating a character.  Characters are complicated and very easy to mess up.  For this reason, you'll want to create a folder for your project.
+
+Find your CryEngine folder, wherever you installed CryEngine.  In the CryEngine folder, locate the folder called 'Objects'.  If you do not have a folder called Objects, this is because you never created one.  For instruction on how to create this folder and why it is necessary see the following article...
 
 XXX
 
-...Avoid triangles at all costs when modeling your character.  This is very important because triangles do not respond well to deformation and your character will not animate well.
+...Under the Objects folder create a new folder and give it a name of your choice; I will name mine 'char'.  This folder will be your project folder and it is where you will put all of the files for your character.  In your newly created project folder, create two additional folders: one called 'animations' and the other called 'textures.'  Animations will be exported to the animations folder and textures to the textures folder.  Great!  Now you are ready to proceed to step 2.
+
+Step 2:  Create Your Character's Mesh.
+
+Begin by modeling your character, however you choose.  Avoid bad geometry such as degenerate faces and non-manifold geometry.  If you do not know what these are or run into problems with these bad geometries later on while exporting, see the following article on how to identify and fix them...
+
+XXX
+
+...Avoid triangles at all costs when modeling your character.  This is very important because triangles do not respond well to deformation and your character will not animate properly.
+
+IMPORTANT: If you want your character to be realistically scaled in the CryEngine you will need to use a unit system.  To enable metric units, navigate to the SCENE tab and, under 'Units', choose 'Metric'.
+
+Once you have completed your mesh, you are ready for step 3.
+
+Step 3:  Create Your Character's Mesh.
 
 
