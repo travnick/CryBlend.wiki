@@ -5,6 +5,8 @@ How to Find:  To find degenerate faces, you can use the CryBlend tool 'Find Dege
 
 How to Fix:  The best way is to move one of the problem vertices out of line with the others in the selected face.  The quick-and-dirty method to eliminate degenerate faces is to use the Shrink/Fatten tool with a small factor like .01.
 
+![pic](https://cloud.githubusercontent.com/assets/6201009/2558906/207afdb4-b761-11e3-85a2-6ff7a547b1a9.png)
+
 # Triangles:
 Triangles aren't always a big deal but you should generally try to avoid them, using quads instead.  As a general rule, avoid triangles in deformable or soft-body meshes (like characters) at all costs; you don't have to worry if they are in a hard-body model like a gun as much.
 
