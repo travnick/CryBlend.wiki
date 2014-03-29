@@ -51,7 +51,7 @@ If you break this rule you will receive an **AttributionError**.
 
 **3.)** **All** bones must trace back to a single root bone and every bone must have a parent excluding the root bone.
 
-Step 4:  Position Your Character and Skeleton Properly:
+### Step 4:  Position Your Character and Skeleton Properly:
 
 By this point you should have a complete character mesh and skeleton, but the character should **NOT** be parented to the skeleton; if the character is parented to the skeleton, un-parent it and delete all of the vertex groups on your character's mesh.
 
