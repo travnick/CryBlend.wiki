@@ -92,7 +92,7 @@ it should eventually break.
 Congratulations you have made a destroyable object for the CryEngine 3!
 
 For more advice on this topic, use this link:
-http://freesdk.crydev.net/display/SDKDOC3/Creating+LODs
+http://docs.cryengine.com/display/SDKDOC3/Breakable+Assets
 
 Note: If the breaking of your object causes lag you can create physics proxies
 for your objects by parenting another object to them called
