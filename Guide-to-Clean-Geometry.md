@@ -29,6 +29,6 @@
 
 * **How to Find:**  Use the Mesh Lint add-on.  If you don't have the add-on, you can find triangles in EDIT mode by deselecting all faces in your mesh and selecting 'Select --> Select Faces by Sides' and then in the 'Select Faces by Sides panel that appears in the toolbar at the left choose 3 for the number of sides.  This will select all 3-sided faces (or triangles).
 
-* **How to Fix:**  Use loop cuts 'ctrl' 'R', knife tool 'K', or dissolving 'X' of edges to get two triangles next to each other.  You can then dissolve the edge connecting the triangles to create a quad.  Remember, two triangles make a quad.  If you only have one triangle to work with, try using loop cuts that end up at the triangle to develop the triangle into a quad.
+* **How to Fix:**  Use loop cuts 'CTRL' 'R', knife tool 'K', or dissolving 'X' of edges to get two triangles next to each other.  You can then dissolve the edge connecting the triangles to create a quad.  Remember, two triangles make a quad.  If you only have one triangle to work with, try using loop cuts that end up at the triangle to develop the triangle into a quad.
 
 * **Quick Fix:**  This may or may not eliminate your triangles.  In EDIT mode, select your mesh and select 'Mesh --> Faces --> Tris to Quads'.  If this doesn't fix your problem, try some of the techniques recommended in the 'How To Fix' section above.
