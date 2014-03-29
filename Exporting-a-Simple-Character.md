@@ -13,7 +13,7 @@ A couple of things to keep in mind when creating your character:
 
 For your character to export successfully and look as expected in the CryEngine you have to follow these steps very carefully!!!
 
-Step 1:  Set up Your Project Folder:
+### Step 1:  Set up Your Project Folder:
 
 It is very important to keep organized when creating a character.  Characters are complicated and very easy to mess up.  For this reason, you'll want to create a folder for your project.
 
@@ -23,7 +23,7 @@ XXX
 
 ...Under the Objects folder create a new folder and give it a name of your choice; I will name mine 'char'.  This folder will be your project folder and it is where you will put all of the files for your character.  In your newly created project folder, create two additional folders: one called 'animations' and the other called 'textures.'  Animations will be exported to the animations folder and textures to the textures folder.  Great!  Now you are ready to proceed to step 2.
 
-Step 2:  Create Your Character's Mesh.
+### Step 2:  Create Your Character's Mesh.
 
 Begin by modeling your character, however you choose.  Avoid bad geometry such as degenerate faces and non-manifold geometry.  If you do not know what these are or run into problems with these bad geometries later on while exporting, see the following article on how to identify and fix them...
 
@@ -35,7 +35,7 @@ XXX
 
 Once you have completed your mesh, you are ready for step 3.
 
-Step 3:  Create Your Character's Skeleton.
+### Step 3:  Create Your Character's Skeleton.
 
 Now you are ready to create the skeleton for your character.  Create the skeleton as you normally would but make sure you follow these **ESSENTIAL** rules:
 
