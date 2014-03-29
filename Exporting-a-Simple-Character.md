@@ -50,3 +50,10 @@ But you **CANNOT** use the following bone-naming scheme: Bone, Bone001, Bone002,
 If you break this rule you will receive an **AttributionError**.
 
 **3.)** **All** bones must trace back to a single root bone and every bone must have a parent excluding the root bone.
+
+Step 4:  Position Your Character and Skeleton Properly:
+
+By this point you should have a complete character mesh and skeleton, but the character should **NOT** be parented to the skeleton; if the character is parented to the skeleton, un-parent it and delete all of the vertex groups on your character's mesh.
+
+You will want your character and skeleton's origins to be placed at the feet of your character.  To do this, move the 3D cursor to the center of the scene.  Do this by navigating to the OBJECT menu and choose 'Snap --> Cursor to Center'.  Select both your character and skeleton in OBJECT mode and move them so that the feet of the character are on top of the ground plane.  Finally, under the OBJECT menu, choose 'Transform --> Origin to 3D Cursor'.
+
