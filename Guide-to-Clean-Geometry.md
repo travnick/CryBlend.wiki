@@ -11,7 +11,7 @@
 Case 1:  Faces that share the same edges and vertices (essentially two faces which share the same space).  
 Case 2:  Three or more faces share the same edge on an object  
 Case 3:  Two or more faces share the same vertex, yet they share no edge  
-Case 4:  Two or more adjacent faces have opposite normal directions
+Case 4:  Two or more adjacent faces have opposite normal directions  
 General: Anything that isn't water tight (you can't pour water into it); this includes perimeter edges but you can ignore those cases.
 
 * **How to Find:**  Use the Mesh Lint add-on.
