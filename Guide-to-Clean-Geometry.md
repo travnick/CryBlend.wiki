@@ -14,6 +14,8 @@
 **Case 4:**  Two or more adjacent faces have oppositely directed normals  
 **General:** Anything that isn't water tight (you can't pour water into it); this includes perimeter edges but you can ignore these instances.
 
+![pic](http://img62.imageshack.us/img62/4604/09nonmanifoldfacesxy7.gif)
+
 * **How to Find:**  Use the Mesh Lint add-on.
 
 * **How to Fix:**  If you have a lot of non-manifold geometry, it is not worth fixing them unless they generate noticeable issues.  If you have non-manifold geometry in a character or other soft-body model, it is recommended you fix the non-manifold geometry so it does not negatively affect deformations.  
