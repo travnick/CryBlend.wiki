@@ -49,4 +49,4 @@ But you **CANNOT** use the following bone-naming scheme: Bone, Bone001, Bone002,
 
 If you break this rule you will receive an **AttributionError**.
 
-**3.)** 
+**3.)** **All** bones must trace back to a single root bone and every bone must have a parent excluding the root bone.
