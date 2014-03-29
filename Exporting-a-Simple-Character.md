@@ -75,7 +75,7 @@ Name your newly created material according to convention.  I will name mine:
 
 char__1__mat__physDefault
 
-**IMPORTANT:**  Don't forget to use **DOUBLE** underscores in between components in your material name.  Also, make sure that you name your library name (the first part of the material name) exactly the same as your CryExportNode, which we will create later.  We're getting there, now let's move onto textures.
+**IMPORTANT:**  Don't forget to use **DOUBLE** underscores in between components in your material name.  Also, make sure that you name your library name (the first part of the material name) exactly the same as your CryExportNode, which we will create later.  We are about half way there; now let's move onto textures.
 
 Step 6:  Setting up Textures.
 
