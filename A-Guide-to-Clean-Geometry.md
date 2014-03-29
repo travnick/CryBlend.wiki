@@ -1,4 +1,4 @@
-# Mesh Lint Addon for Blender:
+##  Mesh Lint Addon for Blender:
 **What is It?**  
 The Mesh Lint add-on locates bad geometry in the objects you model and even has a built-in feature that provides for real-time monitoring (so bad geometry can be detected immediately as it is created).  Features listed directly from the home site include:
 * Tris
