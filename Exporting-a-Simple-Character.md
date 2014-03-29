@@ -59,7 +59,7 @@ You will want your character and skeleton's origins to be placed at the feet of 
 
 XXX
 
-Next, you will want to apply the transformations done to your mesh and skeleton.  With your character's mesh and skeleton selected, press CTRL + A and apply the Location, Rotation, and Scale.
+Next, you will want to apply the transformations done to your mesh and skeleton.  With your character's mesh and skeleton selected, press **CTRL + A** and apply the Location, Rotation, and Scale.
 
 Now you can parent your mesh to your skeleton.  Choose whatever method you prefer.  For my character, I chose to parent the mesh to the armature using automatic weights.  With your character properly positioned you are ready to proceed to the next step.
 
