@@ -12,8 +12,8 @@ Static:
 ##### [Tutorial 4: Deformable Object](Exporting a Deformable Object) - Complete!
 ##### [Tutorial 5: Touch-Bendable Object](Exporting a Touch-Bendable Object) - Complete!
 Animated:
-##### [Tutorial 6: Rigid Body Animation]() - In Progress
-##### [Tutorial 7: Simple Character]() - In Progress
+##### [Tutorial 6: Rigid Body Animation](Exporting a Hard Body Animated Geometry) - In Progress
+##### [Tutorial 7: Simple Character](Exporting a Simple Character) - In Progress
 ##### [Tutorial 8: Human Biped](https://github.com/travnick/CryBlend/wiki/Tutorial-1:-Exporting-a-Character) - Mostly Complete
 ##### [Tutorial 9: FPS](https://github.com/travnick/CryBlend/wiki/Tutorial-2:--Exporting-an-FPS) - In Progress
 Resources:
