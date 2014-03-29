@@ -42,7 +42,7 @@ Once you have completed your mesh, you are ready for step 3.
 
 Now you are ready to create the skeleton for your character.  Create the skeleton as you normally would but make sure you follow these **ESSENTIAL** rules:
 
-**1.)** Name **ALL** bones.  Be sure to **NEVER** use spaces or special characters in your bone names except for underscores.  CryBlend will not be able to read bone names with spaces or other special characters.
+**1.)** Name **ALL** bones.  Be sure to **NEVER** use spaces, symbols, or special characters in your bone names except for underscores.  CryBlend will not be able to read bone names with spaces or other special characters.
 
 **2.)** You **CAN** use the following bone-naming scheme:  Bone000, Bone001, Bone002, Bone003  
 But you **CANNOT** use the following bone-naming scheme: Bone, Bone001, Bone002, Bone003
