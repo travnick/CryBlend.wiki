@@ -2,7 +2,9 @@
 ##### [Overview](Overview) - Complete!
 ##### [What's New?]() - In Progress
 ##### [Programs](Programs) - Complete!
+
 ##### [Setting Up the Asset Pipeline](Setting Up the Asset Pipeline) - Complete!
+##### [A Guide to Clean Geometry](A Guide to Clean Geometry) - Complete!
 Static:
 ##### [Tutorial 1: Static Object](Exporting a Static Object) - Complete!
 ##### [Tutorial 2: LOD's Object]() - In Progress
