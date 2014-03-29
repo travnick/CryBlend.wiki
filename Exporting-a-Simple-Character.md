@@ -11,4 +11,14 @@ A couple of things to keep in mind when creating your character:
 3.) ALWAYS name your character object and corresponding mesh and ALWAYS name your skeleton object and corresponding armature (it doesn't matter what you call them, but NEVER use spaces in names; use underscores instead)!
 4.) Do not parent your character to your skeleton yet - the tutorial will address when to do this!!!
 
+For your character to export successfully and look as expected in the CryEngine you have to follow these steps very carefully!!!
+
+Step 1:  Create Your Character's Mesh.
+
+Begin by modeling your character, however you choose.  Avoid bad geometry such as degenerate faces and non-manifold geometry.  If you run into problems with these bad geometries later on while exporting, see the following articles on how to identify and fix them...
+
+XXX
+
+...Avoid triangles at all costs when modeling your character.  This is very important because triangles do not respond well to deformation and your character will not animate well.
+
 
