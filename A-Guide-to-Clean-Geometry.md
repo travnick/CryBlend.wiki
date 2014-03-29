@@ -52,4 +52,4 @@ The Mesh Lint add-on locates bad geometry in the objects you model and even has 
 
 * **How to Fix:**  Use loop cuts 'CTRL' 'R', knife tool 'K', or dissolving 'X' of edges to get two triangles next to each other.  You can then dissolve the edge connecting the triangles to create a quad.  Remember, two triangles make a quad.  If you only have one triangle to work with, try using loop cuts that end up at the triangle to develop the triangle into a quad.
 
-* **Quick Fix:**  This may or may not eliminate your triangles.  In EDIT mode, select your mesh and select 'Mesh --> Faces --> Tris to Quads'.  If this doesn't fix your problem, try some of the techniques recommended in the 'How To Fix' section above.
+* **Quick Fix:**  This may or may not eliminate your triangles.  In EDIT mode, select your mesh and select 'Mesh --> Faces --> Beautify Fill' and then 'Mesh --> Faces --> Tris to Quads' (or 'ALT' 'F' and then 'ALT' 'J').  If this doesn't fix your problem, try some of the techniques recommended in the 'How To Fix' section above.
