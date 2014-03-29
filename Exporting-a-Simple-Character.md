@@ -21,7 +21,7 @@ Find your CryEngine folder, wherever you installed CryEngine.  In the CryEngine 
 
 XXX
 
-...Under the Objects folder create a new folder and give it a name of your choice; I will name mine 'char'.  This folder will be your project folder and it is where you will put all of the files for your character.  In your newly created project folder, create two additional folders: one called 'animations' and the other called 'textures.'  Animations will be exported to the animations folder and textures to the textures folder.  Great!  Now you are ready to proceed to step 2.
+...Under the Objects folder create a new folder and give it a name of your choice; I will name mine 'char'.  This folder will be your project folder and is where you will put all of the files for your character.  In your newly created project folder, create two additional folders: one called 'animations' and the other called 'textures.'  Animations will be exported to the animations folder and textures to the textures folder.  Great!  Now you are ready to proceed to step 2.
 
 ### Step 2:  Create Your Character's Mesh.
 
