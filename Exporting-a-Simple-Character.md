@@ -8,8 +8,8 @@ A couple of things to keep in mind when creating your character:
 
 1.) Keep your character as low poly as possible.  Recommended: vertexCount < 10,000  
 2.) Use as minimal bones as possible.  Recommended: boneCount < 100  
-3.) ALWAYS name your character object and corresponding mesh and ALWAYS name your skeleton object and corresponding armature (it doesn't matter what you call them, but NEVER use spaces in names; use underscores instead)!
-4.) Do not parent your character to your skeleton yet - the tutorial will address when to do this!!!
+3.) ALWAYS name your character object and corresponding mesh AND your skeleton object and corresponding armature (it doesn't matter what you call them, but NEVER use spaces in names; use underscores instead)!
+4.) Do NOT parent your character to your skeleton yet - the tutorial will address when to do this!!!
 
 For your character to export successfully and look as expected in the CryEngine you have to follow these steps very carefully!!!
 
@@ -17,7 +17,7 @@ Step 1:  Set up Your Project Folder:
 
 It is very important to keep organized when creating a character.  Characters are complicated and very easy to mess up.  For this reason, you'll want to create a folder for your project.
 
-Find your CryEngine folder, wherever you installed CryEngine.  In the CryEngine folder, locate the folder called 'Objects'.  If you do not have a folder called Objects, this is because you never created one.  For instruction on how to create this folder and why it is necessary see the following article...
+Find your CryEngine folder, wherever you installed CryEngine.  In the CryEngine folder, locate the folder called 'Objects'.  If you do not have a folder called Objects, this is because you never created one.  For instruction on how to create this folder and why it is necessary, see the following article...
 
 XXX
 
@@ -31,7 +31,7 @@ XXX
 
 ...Avoid triangles at all costs when modeling your character.  This is very important because triangles do not respond well to deformation and your character will not animate properly.
 
-IMPORTANT: If you want your character to be realistically scaled in the CryEngine you will need to use a unit system.  To enable metric units, navigate to the SCENE tab and, under 'Units', choose 'Metric'.
+IMPORTANT: If you want your character to be realistically scaled in the CryEngine you will need to use a unit system.  To enable metric units, navigate to the SCENE tab and, under 'Units', choose 'Metric'.  Now your PROPERTIES panel will display your object's dimensions in meters.  A reasonable height for a human character is 1.8 meters.
 
 Once you have completed your mesh, you are ready for step 3.
 
