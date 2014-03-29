@@ -2,3 +2,10 @@ This tutorial will outline the process of exporting a character from Blender 2.6
 
 A character consists of several key components: a soft body (or deformable) mesh attached to a skeleton.  For our basic character we will consider the export of a single mesh and skeleton.  Here is the character we will be exporting (generated using MakeHuman 1.0 alpha 7).
 
+XXX
+
+A couple of things to keep in mind when creating your character:
+1.) Keep your character as low poly as possible.  Recommended: vertexCount < 10,000
+2.) Use as minimal bones as possible.  Recommended: boneCount < 100
+3.) ALWAYS name your character object and corresponding mesh and ALWAYS name your skeleton object and corresponding armature (It doesn't matter what you call them, but NEVER use spaces)!
+
