@@ -3,7 +3,7 @@
 
 * **How to Find:**  To find degenerate faces, you can use the CryBlend tool 'Find Degenerate Faces' (use this tool in OBJECT Mode with your object selected) - it will select the degenerate faces and you can proceed to fix them.
 
-* **How to Fix:**  The best way is to move one of the problem vertices out of line with the others in the selected face.
+* **How to Fix:**  The best way is to manually grab each vertex and move them in such a way that produces a nice clean face (a convex face with non-zero area).
 
 * **Quick Fix:**  The quick-and-dirty method to eliminate degenerate faces is to use the Shrink/Fatten tool with a small factor like .01.
 
