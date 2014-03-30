@@ -77,7 +77,7 @@ char__1__mat__physDefault
 
 **IMPORTANT:**  Don't forget to use **DOUBLE** underscores in between components in your material name.  Also, make sure that you name your library name (the first part of the material name) exactly the same as your CryExportNode, which we will create later.  We are about half way there; now let's move onto textures.
 
-Step 6:  Setting up Textures.
+### Step 6:  Setting up Textures.
 
 For CryEngine to use your textures, they must be in a special compressed format called the .dds.  The .dds is a compressed version of the .tiff file.  We can use the RC (resource compiler) to convert .tiff files to .dds files.
 
