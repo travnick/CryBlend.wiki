@@ -79,4 +79,23 @@ char__1__mat__physDefault
 
 Step 6:  Setting up Textures.
 
+For CryEngine to use your textures, they must be in a special compressed format called the .dds.  The .dds is a compressed version of the .tiff file.  We can use the RC (resource compiler) to convert .tiff files to .dds files.
+
+If your textures are not already in the .tiff format, you will need to convert them.  You can do this using an image editing software such as GIMP or Photoshop.  GIMP is free, so I will be using GIMP.  If you would like to download GIMP, see the following article with links to assorted useful programs...
+
+XXX
+
+...To convert your file to a .tiff using GIMP, simply open your image in GIMP and from the FILE menu, choose 'Export to'.  Name your file and add the ending .tiff.  Export your file with no compression to the 'textures' folder you created in your project directory.  Do this for all of your textures, diffuse, specular, etc.
+
+Once you have .tiff's for all of your textures, see the following article for information on how to convert them to .dds files.
+
+XXX
+
+...Make sure your .dds files are placed in the 'textures' folder under your project directory.  Now, in Blender, navigate to the TEXTURES tab for your material.  Add as many texture slots as you need and select 'Image or Movie' for the Type.  Scroll down in TEXTURES tab and under 'Mapping' choose your Coordinates to be UV.
+
+The next step varies depending on what type of texture(s) you are exporting...
+**1.)** If it is a diffuse texture --> under 'Influence - Diffuse' check the box for Color.
+**2.)** If it is a specular texture --> under 'Influence - Specular' check the box for Color.
+**3.)** If it is a normal texture --> under 'Influence - Geometry' check the box for Normal.
+
 x
