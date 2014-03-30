@@ -2,6 +2,7 @@
 ##### [Overview](Overview) - Complete!
 ##### [What's New?]() - In Progress
 ##### [Programs](Programs) - Complete!
+##### [Offline Tutorials)(Offline Tutorials) - Complete!
 
 ##### [Setting Up the Asset Pipeline](Setting Up the Asset Pipeline) - Complete!
 ##### [A Guide to Clean Geometry](A Guide to Clean Geometry) - Complete!
