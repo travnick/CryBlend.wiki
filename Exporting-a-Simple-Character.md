@@ -135,3 +135,9 @@ To create fakebones for your skeleton, select your character in OBJECT mode and,
 
 ### Step 8:  Exporting and Testing Your Character.
 
+You are now ready to export your base character to the engine!  You should **ALWAYS** save before exporting however in case Blender crashes. To export your character, select all items in the scene by pressing 'A', navigate to the CryBlend menu, and, from the dropdown, choose 'Export to Game'.  Give your export file a name (this name can be anything - it will be the name of the unconverted Collada or .dae file).  I will name my export 'char' to be consistent.  It is very **IMPORTANT** that you select the following options from the export menu shown below:
+
+XXX
+
+When you have completed the above, you may click 'Export'.  Depending on the size and complexity of your character, the export may take anywhere from 30 seconds to 20 minutes.  A character of about 2000 verts and 100 bones takes about 30 seconds to a minute on my computer but be patient if it takes longer.  During the course of the export Blender may stop responding but this is normal and there is no need to panic.
+
