@@ -94,8 +94,11 @@ XXX
 ...Make sure your .dds files are placed in the 'textures' folder under your project directory.  Now, in Blender, navigate to the TEXTURES tab for your material.  Add as many texture slots as you need and select 'Image or Movie' for the Type.  Scroll down in TEXTURES tab and under 'Mapping' choose your Coordinates to be UV.
 
 The next step varies depending on what type of texture(s) you are exporting...
+
 **1.)** If it is a diffuse texture --> under 'Influence - Diffuse' check the box for Color.
+
 **2.)** If it is a specular texture --> under 'Influence - Specular' check the box for Color.
+
 **3.)** If it is a normal texture --> under 'Influence - Geometry' check the box for Normal.
 
 x
