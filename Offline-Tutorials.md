@@ -1,4 +1,4 @@
-For those of you with poor internet connection or limited internet access, click on the below link to access 18 offline tutorials covering the CryBlend topics mentioned below.  Feel free to download them to your computer for unlimited offline access...
+For those of you with poor internet connection or limited internet access, click on the below link to access 18 offline tutorials covering the CryBlend topics mentioned below.  Feel free to download them to your computer so that you can watch them offline.
 
 [Offline Tutorials](https://www.dropbox.com/sh/tzwxecoz23eihpk/eZI91TfJE2?lst)
 
