@@ -15,8 +15,9 @@ Static:
 Animated:
 ##### [Tutorial 6: Rigid Body Animation](Exporting a Hard Body Animated Geometry) - In Progress
 ##### [Tutorial 7: Simple Character](Exporting a Simple Character) - In Progress
-##### [Tutorial 8: Human Biped](https://github.com/travnick/CryBlend/wiki/Tutorial-1:-Exporting-a-Character) - Mostly Complete
-##### [Tutorial 9: FPS](https://github.com/travnick/CryBlend/wiki/Tutorial-2:--Exporting-an-FPS) - In Progress
+##### [Tutorial 8: Complicating a Simple Character](Complicating a Simple Character) - In Progress
+##### [Tutorial 9: Human Biped](https://github.com/travnick/CryBlend/wiki/Tutorial-1:-Exporting-a-Character) - Mostly Complete
+##### [Tutorial 10: FPS](https://github.com/travnick/CryBlend/wiki/Tutorial-2:--Exporting-an-FPS) - In Progress
 Resources:
 ##### [Additional Tutorials](https://github.com/travnick/CryBlend/wiki/Resources)
 ##### [Texture conversion to DDS](Converting-textures-to-dds)
