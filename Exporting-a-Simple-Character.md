@@ -114,3 +114,9 @@ We are nearly ready to export our character.  The next step is to add both the c
 **libraryName**__1__materialName__physDefault
 
 This is a crucial step!  If these names do not agree, no nodes will be able to be loaded from the scene and the export will fail.
+
+For my example, I will be naming my CryExportNode 'char' to match my material library name as seen below:
+
+**char**__1__mat__physDefault
+
+CryExportNode's are just specially named groups.  This means you can edit the name of your CryExportNode or remove items from this node at any point you need to.  You can view and edit your CryExportNode if you select an object in the CryExportNode and navigate to the OBJECT tab.  Scroll down until you see the heading 'Groups' and your CryExportNode should be located there.
