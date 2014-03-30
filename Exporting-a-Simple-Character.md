@@ -63,7 +63,7 @@ Next, you will want to apply the transformations done to your mesh and skeleton.
 
 Now you can parent your mesh to your skeleton.  Choose whatever method you prefer.  For my character, I chose to parent the mesh to the armature using automatic weights.  With your character properly positioned you are ready to proceed to the next step.
 
-### Step 5:  Setting up Materials.
+### Step 5:  Setting Up Materials.
 
 For this step, you really need to have an understanding of the CryBlend conventions for materials.  If you do not know the naming conventions, I recommend you read the following article on naming materials...
 
@@ -77,7 +77,7 @@ char__1__mat__physDefault
 
 **IMPORTANT:**  Don't forget to use **DOUBLE** underscores in between components in your material name.  Also, make sure that you name your library name (the first part of the material name) exactly the same as your CryExportNode, which we will create later.  We are about half way there; now let's move onto textures.
 
-### Step 6:  Setting up Textures.
+### Step 6:  Setting Up Textures.
 
 For CryEngine to use your textures, they must be in a special compressed format called the .dds.  The .dds is a compressed version of the .tiff file.  We can use the RC (resource compiler) to convert .tiff files to .dds files.
 
@@ -101,4 +101,16 @@ The next step varies depending on what type of texture(s) you are exporting...
 
 **3.)** If it is a normal texture --> under 'Influence - Geometry' check the box for Normal.
 
-x
+After you have your textures setup, the last step is to select your character mesh, enter into EDIT mode, and unwrap your mesh; this will generate your UV map which is necessary for export.  With your mesh unwrapped you should link your UV map to the respective texture(s) for your character.  You can do this by opening the UV Image Editor with your mesh selected in EDIT mode and selecting your texture(s) from the dropdown.  Or you can link your UV's by scrolling down in the TEXTURES tab and, under 'Mapping' selecting your mesh from the 'Map' dropdown.
+
+**NOTE:**  If you want to view your texture and ensure it is working, select GLSL (under 'Display' in older versions of Blender and under 'Shading' in newer versions) in the PROPERTIES panel and choose 'Textured Solid' if you want to see your texture in solid mode.  Otherwise, you can choose 'texture mode', but you will have to add a light to your scene to see your object's texture.
+
+Step 7:  Add Your Mesh and Skeleton to a CryExportNode.
+
+We are nearly ready to export our character.  The next step is to add both the character and skeleton to a CryExportNode.  To do this, select both your mesh and skeleton in OBJECT mode and, under the CryBlend menu, select 'Add CryExportNode'.
+
+**IMPORTANT:**  Name your CryExportNode **EXACTLY THE SAME** as your library name on the character's material.  The library name is the first component in the material name:
+
+**libraryName**__1__materialName__physDefault
+
+This is a crucial step!  If these names do not agree, no nodes will be able to be loaded from the scene and the export will fail.
