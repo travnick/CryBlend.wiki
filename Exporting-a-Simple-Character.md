@@ -105,7 +105,7 @@ After you have your textures setup, the last step is to select your character me
 
 **NOTE:**  If you want to view your texture and ensure it is working, select GLSL (under 'Display' in older versions of Blender and under 'Shading' in newer versions) in the PROPERTIES panel and choose 'Textured Solid' if you want to see your texture in solid mode.  Otherwise, you can choose 'texture mode', but you will have to add a light to your scene to see your object's texture.
 
-Step 7:  Add Your Mesh and Skeleton to a CryExportNode.
+### Step 7:  Add Your Mesh and Skeleton to a CryExportNode.
 
 We are nearly ready to export our character.  The next step is to add both the character and skeleton to a CryExportNode.  To do this, select both your mesh and skeleton in OBJECT mode and, under the CryBlend menu, select 'Add CryExportNode'.
 
