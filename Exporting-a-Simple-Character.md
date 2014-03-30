@@ -91,7 +91,7 @@ Once you have .tiff's for all of your textures, see the following article for in
 
 XXX
 
-...Make sure your .dds files are placed in the 'textures' folder under your project directory.  Now, in Blender, navigate to the TEXTURES tab for your material.  Add as many texture slots as you need and select 'Image or Movie' for the Type.  Scroll down in TEXTURES tab and under 'Mapping' choose your Coordinates to be UV.
+...Make sure your .dds files are placed in the 'textures' folder under your project directory.  Now, in Blender, navigate to the TEXTURES tab for your material.  Add as many texture slots as you need and select 'Image or Movie' for the Type.  Scroll down in the TEXTURES tab and, under 'Mapping', choose your Coordinates to be UV.
 
 The next step varies depending on what type of texture(s) you are exporting...
 
