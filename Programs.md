@@ -1,9 +1,9 @@
 **Required Programs:**
 
-Blender 2.69:  
+Blender 2.7:  
 http://www.blender.org/download/
 
-CryBlend 12.2.2:  
+CryBlend 4.12.2:  
 https://github.com/travnick/CryBlend/releases
 
 CryEngine 3.4.5:  
