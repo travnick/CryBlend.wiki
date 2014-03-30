@@ -1,4 +1,4 @@
-Click on the below link to access 18 offline tutorials covering CryBlend topics mentioned below:
+Click on the below link to access 18 offline tutorials covering the CryBlend topics mentioned below:
 
 [Offline Tutorials](https://www.dropbox.com/sh/tzwxecoz23eihpk/eZI91TfJE2?lst)
 
