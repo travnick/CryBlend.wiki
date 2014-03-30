@@ -119,4 +119,7 @@ For my example, I will be naming my CryExportNode 'char' to match my material li
 
 **char**__1__mat__physDefault
 
-CryExportNode's are just specially named groups.  This means you can edit the name of your CryExportNode or remove items from this node at any point you need to.  You can view and edit your CryExportNode if you select an object in the CryExportNode and navigate to the OBJECT tab.  Scroll down until you see the heading 'Groups' and your CryExportNode should be located there.
+CryExportNode's are just specially named groups.  This means you can edit the name of your CryExportNode or remove items from this node at any point you need to.  You can view and edit your CryExportNode if you select an object in the CryExportNode and navigate to the OBJECT tab.  Scroll down until you see the heading 'Groups' and your CryExportNode should be located there.  You should always check the groups your objects belong to.  Make sure your character and skeleton do not belong to any other groups except for the CryExportNode you specified.
+
+If your CryExportNode was successfully created you should notice that when your objects are selected, they are now outlined in green.  When objects are in groups, they appear outlined in green; when not in any groups, they appear outlined in orange.
+
