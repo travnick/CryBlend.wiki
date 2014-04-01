@@ -4,22 +4,21 @@
 ##### [Programs](Programs) - Complete!
 ##### [Offline Tutorials](Offline Tutorials) - Complete!
 ##### [Example Files](Example Files) - Complete!
-
-
+### Getting Started:
 ##### [Setting Up the Asset Pipeline](Setting Up the Asset Pipeline) - Complete!
 ##### [A Guide to Clean Geometry](A Guide to Clean Geometry) - Complete!
-Static:
+### Static Geometries:
 ##### [Tutorial 1: Static Object](Exporting a Static Object) - Complete!
 ##### [Tutorial 2: LOD's Object](Exporting an Object with LOD's) - Complete!
 ##### [Tutorial 3: Breakable Object](Exporting a Breakable Object) - Complete!
 ##### [Tutorial 4: Deformable Object](Exporting a Deformable Object) - Complete!
 ##### [Tutorial 5: Touch-Bendable Object](Exporting a Touch-Bendable Object) - Complete!
-Animated:
+### Animated Geometries:
 ##### [Tutorial 6: Rigid Body Animation](Exporting a Hard Body Animated Geometry) - In Progress
 ##### [Tutorial 7: Simple Character](Exporting a Simple Character) - In Progress
 ##### [Tutorial 8: Complicating a Simple Character](Complicating a Simple Character) - In Progress
 ##### [Tutorial 9: Human Biped](https://github.com/travnick/CryBlend/wiki/Tutorial-1:-Exporting-a-Character) - Deprecated
 ##### [Tutorial 10: FPS](https://github.com/travnick/CryBlend/wiki/Tutorial-2:--Exporting-an-FPS) - In Progress
-Resources:
+### Resources:
 ##### [Additional Tutorials](https://github.com/travnick/CryBlend/wiki/Resources)
 ##### [Texture conversion to DDS](Converting-textures-to-dds)
