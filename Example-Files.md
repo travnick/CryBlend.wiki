@@ -1,4 +1,4 @@
-Click on the below link to access 13 example .blend's for your reference covering the CryBlend topics mentioned below.  They should help you to understand the proper way to setup your scene to export a particular object type.
+Click on the below link to access 13 example .blend's for your reference covering the CryBlend topics mentioned below.  They should help you to understand the proper way to set your scene up to export a variety of different object types.
 
 [Offline Tutorials](https://drive.google.com/folderview?id=0BzhPh7Mku0dsWXQ4ZnNTN0VZWkE&usp=sharing)
 
