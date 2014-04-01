@@ -6,5 +6,5 @@ Click on the below link to access 13 example .blend's for your reference coverin
 Example files on breakables, character geometry, deformables, first person arms setup, first person rifle setup, first person weapon setup, hard body animation, jointed breakables, levels of detail (or LOD's), static geometry, third person rifle setup, third person weapon setup, and touch-bendable geometry.
 
 **Authors:**
-- Duo Oratar.
-- dwhite4.
+- Duo Oratar
+- dwhite4
