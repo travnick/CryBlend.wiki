@@ -1,6 +1,6 @@
 Click on the below link to access 13 example .blend's for your reference covering the CryBlend topics mentioned below.  They should help you to understand the proper way to set your scene up to export a variety of different object types.
 
-[Example Files](https://drive.google.com/folderview?id=0BzhPh7Mku0dsWXQ4ZnNTN0VZWkE&usp=sharing)
+[Example Files](https://onedrive.live.com/redir?resid=75EFBE308FAA88BE%21175)
 
 **Check out the brand new complexCharacter Folder** with example files for: 1_characterGeometry, 2_characterAnimation, 3_interchangeableParts, 4_characterLODs, 5_particleEffectsOnAnimations, and 6_characterCollisionAndRagdollPhysics.  Proceed in that order for the best results.
 
