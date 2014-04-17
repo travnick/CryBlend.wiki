@@ -5,6 +5,7 @@
 ##### [Offline Tutorials](Offline Tutorials) - Complete!
 ##### [Example Files](Example Files) - Complete!
 ### Getting Started:
+##### [Finding the Resource Compiler](Finding the Resource Compiler)
 ##### [Setting Up the Asset Pipeline](Setting Up the Asset Pipeline) - Complete!
 ##### [A Guide to Clean Geometry](A Guide to Clean Geometry) - Complete!
 ### Static Geometries:
