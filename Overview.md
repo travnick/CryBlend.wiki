@@ -1,36 +1,30 @@
-CryBlend is a CryEngine3 Utility and Exporter for Blender.
+CryBlend is a CryEngine3 Utility and Exporter for Blender, available for download on GitHub with the most recent  changelog.
 
-Available for download on GitHub with most recent  changelog.
-
-Wiki tutorials/example files can be found here. 
-
-Do you want to help improve CryBlend? Don't hesitate to drop us a PM, report an issue or request a feature on Github.
-
-We are looking for anyone who has experience in python programming in Blender or who would like to learn how.
+Do you want to help improve CryBlend? Don't hesitate to drop us a PM, report an issue or request a feature on Github.  We are looking for anyone who has experience in python programming in Blender or who would like to learn how.
 
 Features:
-•Basic exporting of static geometry (.cgf)
-•Exporting pre-broken breakables (.cgf)
-•Exporting deformable objects (.cgf)
-•Material export (.mtl)
-•Exporting of hard body animated geometry (.cga)
-•Exporting of hard body animations (.anm)
-•Exporting of character files (.chr) to pre-3.5.X
-•Exporting of character animations (.caf) to pre-3.5.X
-•LODs
-•Vegetation Bending
-•IK export
-•Cloth/Rope
+* Basic exporting of static geometry (.cgf)
+* Exporting pre-broken breakables (.cgf)
+* Exporting deformable objects (.cgf)
+* Material export (.mtl)
+* Exporting of hard body animated geometry (.cga)
+* Exporting of hard body animations (.anm)
+* Exporting of character files (.chr) to pre-3.5.X
+* Exporting of character animations (.caf) to pre-3.5.X
+* LODs
+* Vegetation Bending
+* IK export
+* Cloth/Rope
 
 To do:
-•User Manual
-•Exporting the position of the root bone for animation (not certain this is needed yet...).
-•Morph animation
-•Scale animation
-•More Tutorials
-•Interpreting bone parenting as full weighting.
-•Reduce exporting time.
-•Removing the need for fakebones.
+* User Manual
+* Exporting the position of the root bone for animation (not certain this is needed yet...).
+* Morph animation
+* Scale animation
+* More Tutorials
+* Interpreting bone parenting as full weighting.
+* Reduce exporting time.
+* Removing the need for fakebones.
 
 **Manual**
 
