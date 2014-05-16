@@ -1,4 +1,4 @@
-**Required Programs:**
+### Required Programs:
 
 [Blender 2.7](http://www.blender.org/download/)  
 
@@ -6,7 +6,7 @@
 
 [CryEngine 3.4.5](http://www.crydev.net/dm_eds/download_detail.php?id=4)  
 
-**Supportive Programs:**
+### Supportive Programs:
 
 [MakeHuman 1.0 alpha 7](http://www.makehuman.org/content/download_alpha_7.html) 
 
