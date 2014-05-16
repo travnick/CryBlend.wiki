@@ -8,14 +8,10 @@
 
 **Supportive Programs:**
 
-MakeHuman 1.0 alpha 7:  
-http://www.makehuman.org/content/download_alpha_7.html
+[MakeHuman 1.0 alpha 7](http://www.makehuman.org/content/download_alpha_7.html) 
 
-Gimp 2.8.10:  
-http://www.gimp.org/downloads/
+[Gimp 2.8.10](http://www.gimp.org/downloads/)  
 
-7-Zip 9.20:  
-http://www.7-zip.org/download.html
+[7-Zip 9.20](http://www.7-zip.org/download.html)  
 
-Notepad++:  
-http://notepad-plus-plus.org/download/v6.5.5.html
+[Notepad++](http://notepad-plus-plus.org/download/v6.5.5.html)  
