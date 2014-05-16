@@ -26,7 +26,7 @@ Do you want to help improve CryBlend? Don't hesitate to drop us a PM, report an 
 * Reduce exporting time.
 * Removing the need for fakebones.
 
-**Manual**
+**User Manual**
 
 http://www.crydev.net/viewtopic.php?f=315&t=103136&p=1114586#p1114586
 
