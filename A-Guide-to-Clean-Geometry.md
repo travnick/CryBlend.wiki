@@ -33,7 +33,7 @@ The Mesh Lint add-on locates bad geometry in the objects you model and even has 
 **Case 4:**  Two or more adjacent faces have oppositely directed normals  
 **General:** Anything that isn't water tight (you can't pour water into it); this includes perimeter edges but you can ignore these instances.
 
-![pic](http://img62.imageshack.us/img62/4604/09nonmanifoldfacesxy7.gif)
+![pic](https://cloud.githubusercontent.com/assets/6201009/3003191/0cf24942-dd4e-11e3-86e8-d29832dc4315.gif)
 
 * **How to Find:**  Use the Mesh Lint add-on.
 
