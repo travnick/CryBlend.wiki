@@ -1,5 +1,5 @@
 ##### [Meet the Team](https://github.com/travnick/CryBlend/wiki/Meet-the-Team) - Complete!
-##### [Overview](Overview) - Complete!
+##### [What is CryBlend?](What is CryBlend?) - Complete!
 ##### [What's New?](What's New?) - In Progress
 ##### [Programs](Programs) - Complete!
 ##### [Offline Tutorials](Offline Tutorials) - Complete!
