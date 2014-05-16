@@ -2,7 +2,7 @@ CryBlend is a CryEngine3 Utility and Exporter for Blender, available for downloa
 
 Do you want to help improve CryBlend? Don't hesitate to drop us a PM, report an issue or request a feature on [GitHub.](https://github.com/travnick/CryBlend/issues?state=open)  We are looking for anyone who has experience in python programming in Blender or who would like to learn how.
 
-# Our Mission:
+### Our Mission:
 
 CryEngine, a game engine founded in 1999 in Germany, recently announced the release of its newest stable engine March 3, 2014.  Version 3.5.8 and adjacent versions of 3.5.X have introduced a plethora of new features including a sophisticated mannequin system which supports high level, cooperative and intelligent animation, numerous bug fixes and optimizations, cluster detection for grouping of AI units, and additional wrinkle map support.  Having made significant changes to the engine from the release of 3.4.X to 3.5.X, concurrent changes were made to the CryMax and CryMaya exporters to support the newest file formats.  CryMax and CryMaya are the names given to the exporter plugins for 3D modeling programs 3ds Max and Maya, used for asset creation by CryEngine users and game developers around the world.
 
