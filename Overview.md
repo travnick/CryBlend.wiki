@@ -30,7 +30,7 @@ Do you want to help improve CryBlend? Don't hesitate to drop us a PM, report an 
 
 http://www.crydev.net/viewtopic.php?f=315&t=103136&p=1114586#p1114586
 
-**Contents**  
+**Contents:**  
 
 02 - Legal  
 03 - Important  
@@ -44,7 +44,7 @@ http://www.crydev.net/viewtopic.php?f=315&t=103136&p=1114586#p1114586
 28 - Deformable  
 34 - Touch Bendable Object  
 
-**Tutorials**
+**Tutorials:**
 
 Static Object:  
 http://www.youtube.com/watch?v=c933JfQyJFs  
