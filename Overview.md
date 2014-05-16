@@ -35,7 +35,7 @@ http://www.crydev.net/viewtopic.php?f=315&t=103136&p=1114586#p1114586
 02 - Legal  
 03 - Important  
 04 - File Types  
-05 - Intro  
+05 - Introduction  
 06 - Installing Cryblend  
 07 - Material Naming  
 09 - Static Object  
