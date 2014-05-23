@@ -16,6 +16,7 @@
 ##### [Tutorial 5: Touch-Bendable Object](Exporting a Touch-Bendable Object) - Complete!
 ### Animated Geometries:
 ##### [Tutorial 6: Rigid Body Animation](Exporting a Hard Body Animated Geometry) - In Progress
+Work on character tutorials has been stopped temporarily until fakebones have been removed from CryBlend altogether.  When fakebones have been removed from CryBlend, construction of character tutorials will continue.
 ##### [Tutorial 7: Simple Character](Exporting a Simple Character) - In Progress
 ##### [Tutorial 8: Complicating a Simple Character](Complicating a Simple Character) - In Progress
 ##### [Tutorial 9: Human Biped](Deprecated.) - Deprecated
