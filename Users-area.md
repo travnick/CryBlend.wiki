@@ -1,4 +1,4 @@
-**Update:**  Work on character tutorials has been stopped temporarily until fakebones have been removed from CryBlend altogether.  When fakebones have been removed from CryBlend, construction of character tutorials will continue.
+**Update:**  Work on character and FPS tutorials has been stopped temporarily until fakebones have been removed from CryBlend altogether.  When fakebones have been removed from CryBlend, construction of character and FPS tutorials will resume.
 ##### [What is CryBlend?](CryBlend) - Complete!
 ##### [Meet the Team](https://github.com/travnick/CryBlend/wiki/Meet-the-Team) - Complete!
 ##### [What's New?](What's New?) - In Progress
