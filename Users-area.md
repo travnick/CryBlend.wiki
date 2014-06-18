@@ -2,11 +2,12 @@
 ### CryBlend:
 ##### [What is CryBlend?](CryBlend) - Complete!
 ##### [Meet the Team](https://github.com/travnick/CryBlend/wiki/Meet-the-Team) - Complete!
-##### [What's New?](What's New?) - In Progress
 ##### [Compatibility](Compatibility) - Complete!
+### Resources:
 ##### [Offline Tutorials](Offline Tutorials) - Complete!
 ##### [Example Files](Example Files) - Complete!
 ##### [Programs](Programs) - Complete!
+##### [Texture conversion to DDS](Converting-textures-to-dds)
 ### Getting Started:
 **(section complete)**
 ##### [Tutorial 1: Finding the Resource Compiler](Finding the Resource Compiler)
@@ -25,6 +26,3 @@
 ##### [Tutorial 3: Complicating a Simple Character](Complicating a Simple Character) - In Progress
 ##### [Tutorial 4: Human Biped](Deprecated.) - Deprecated
 ##### [Tutorial 5: FPS](https://github.com/travnick/CryBlend/wiki/Tutorial-2:--Exporting-an-FPS) - In Progress
-### Resources:
-##### [Additional Tutorials](https://github.com/travnick/CryBlend/wiki/Resources)
-##### [Texture conversion to DDS](Converting-textures-to-dds)
