@@ -25,6 +25,8 @@ A common inconvenience for many aspiring game designers and 3D artists is that 3
 
 ### User Manual
 
+**Download:**  
+
 http://www.crydev.net/viewtopic.php?f=315&t=103136&p=1114586#p1114586
 
 **Contents:**  
