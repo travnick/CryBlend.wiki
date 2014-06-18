@@ -1,4 +1,5 @@
 **Update:**  Work on character and FPS tutorials has been stopped temporarily until fakebones have been removed from CryBlend altogether.  When fakebones have been removed from CryBlend, construction of character and FPS tutorials will resume.
+### CryBlend:
 ##### [What is CryBlend?](CryBlend) - Complete!
 ##### [Meet the Team](https://github.com/travnick/CryBlend/wiki/Meet-the-Team) - Complete!
 ##### [What's New?](What's New?) - In Progress
@@ -8,9 +9,9 @@
 ##### [Programs](Programs) - Complete!
 ### Getting Started:
 **(section complete)**
-##### [Finding the Resource Compiler](Finding the Resource Compiler)
-##### [Setting Up the Asset Pipeline](Setting Up the Asset Pipeline)
-##### [A Guide to Clean Geometry](A Guide to Clean Geometry)
+##### [Tutorial 1: Finding the Resource Compiler](Finding the Resource Compiler)
+##### [Tutorial 2: Setting Up the Asset Pipeline](Setting Up the Asset Pipeline)
+##### [Tutorial 3: A Guide to Clean Geometry](A Guide to Clean Geometry)
 ### Static Geometries:
 **(section complete)**
 ##### [Tutorial 1: Static Object](Exporting a Static Object)
