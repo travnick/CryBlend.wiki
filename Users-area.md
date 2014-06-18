@@ -7,9 +7,10 @@
 ##### [Example Files](Example Files) - Complete!
 ##### [Programs](Programs) - Complete!
 ### Getting Started:
-##### [Finding the Resource Compiler](Finding the Resource Compiler) - Complete!
-##### [Setting Up the Asset Pipeline](Setting Up the Asset Pipeline) - Complete!
-##### [A Guide to Clean Geometry](A Guide to Clean Geometry) - Complete!
+(section complete)
+##### [Finding the Resource Compiler](Finding the Resource Compiler)
+##### [Setting Up the Asset Pipeline](Setting Up the Asset Pipeline)
+##### [A Guide to Clean Geometry](A Guide to Clean Geometry)
 ### Static Geometries:
 ##### [Tutorial 1: Static Object](Exporting a Static Object) - Complete!
 ##### [Tutorial 2: LOD's Object](Exporting an Object with LOD's) - Complete!
