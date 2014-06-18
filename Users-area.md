@@ -19,11 +19,11 @@
 ##### [Tutorial 4: Deformable Object](Exporting a Deformable Object)
 ##### [Tutorial 5: Touch-Bendable Object](Exporting a Touch-Bendable Object)
 ### Animated Geometries:
-##### [Tutorial 6: Rigid Body Animation](Exporting a Hard Body Animated Geometry) - In Progress
-##### [Tutorial 7: Simple Character](Exporting a Simple Character) - In Progress
-##### [Tutorial 8: Complicating a Simple Character](Complicating a Simple Character) - In Progress
-##### [Tutorial 9: Human Biped](Deprecated.) - Deprecated
-##### [Tutorial 10: FPS](https://github.com/travnick/CryBlend/wiki/Tutorial-2:--Exporting-an-FPS) - In Progress
+##### [Tutorial 1: Rigid Body Animation](Exporting a Hard Body Animated Geometry) - In Progress
+##### [Tutorial 2: Simple Character](Exporting a Simple Character) - In Progress
+##### [Tutorial 3: Complicating a Simple Character](Complicating a Simple Character) - In Progress
+##### [Tutorial 4: Human Biped](Deprecated.) - Deprecated
+##### [Tutorial 5: FPS](https://github.com/travnick/CryBlend/wiki/Tutorial-2:--Exporting-an-FPS) - In Progress
 ### Resources:
 ##### [Additional Tutorials](https://github.com/travnick/CryBlend/wiki/Resources)
 ##### [Texture conversion to DDS](Converting-textures-to-dds)
