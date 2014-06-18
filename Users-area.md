@@ -12,11 +12,12 @@
 ##### [Setting Up the Asset Pipeline](Setting Up the Asset Pipeline)
 ##### [A Guide to Clean Geometry](A Guide to Clean Geometry)
 ### Static Geometries:
-##### [Tutorial 1: Static Object](Exporting a Static Object) - Complete!
-##### [Tutorial 2: LOD's Object](Exporting an Object with LOD's) - Complete!
-##### [Tutorial 3: Breakable Object](Exporting a Breakable Object) - Complete!
-##### [Tutorial 4: Deformable Object](Exporting a Deformable Object) - Complete!
-##### [Tutorial 5: Touch-Bendable Object](Exporting a Touch-Bendable Object) - Complete!
+(section complete)
+##### [Tutorial 1: Static Object](Exporting a Static Object)
+##### [Tutorial 2: LOD's Object](Exporting an Object with LOD's)
+##### [Tutorial 3: Breakable Object](Exporting a Breakable Object)
+##### [Tutorial 4: Deformable Object](Exporting a Deformable Object)
+##### [Tutorial 5: Touch-Bendable Object](Exporting a Touch-Bendable Object)
 ### Animated Geometries:
 ##### [Tutorial 6: Rigid Body Animation](Exporting a Hard Body Animated Geometry) - In Progress
 ##### [Tutorial 7: Simple Character](Exporting a Simple Character) - In Progress
