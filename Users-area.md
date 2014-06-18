@@ -2,6 +2,7 @@
 ##### [What is CryBlend?](CryBlend) - Complete!
 ##### [Meet the Team](https://github.com/travnick/CryBlend/wiki/Meet-the-Team) - Complete!
 ##### [What's New?](What's New?) - In Progress
+##### [Compatibility](Compatibility) - Complete!
 ##### [Offline Tutorials](Offline Tutorials) - Complete!
 ##### [Example Files](Example Files) - Complete!
 ##### [Programs](Programs) - Complete!
