@@ -17,21 +17,22 @@ This leads to underweight and overweight vertices.  Underweight vertices have a 
 ### Translation:
 CryEngine requires that you name all of your materials using the following convention:
 libraryName__ID__materialName__physicsType
-**libraryName** is equivalent to the name of your CryExportNode and defines the object to be exported.
-**materialName** defines the name of your material or a subpart of the object to be exported.
-**ID** defines the number of the material (make sure not to skip any numbers and always start on 1).
+
+**libraryName** is equivalent to the name of your CryExportNode and defines the object to be exported.  
+**materialName** defines the name of your material or a subpart of the object to be exported.  
+**ID** defines the number of the material (make sure not to skip any numbers and always start on 1).  
 **physicsType** defines the type of physics you want your object to have.  Choose between:
-__physDefault – Normal physical collision, the object cannot be walked
-through, shot through, etc.
-__physNone – No collision, object is visible, but the player can walk straight
-through.
-__physProxyNoDraw – Normal physical collision but the object will not
-actually be displayed in the engine, this is used for simpler versions of
-meshes specifically used for physical collision called physics proxies.
-__physNoCollide – This is used to mark the areas of an object (usually
-vegetation) where touch bending can occur.
-__physObstruct – Stops the AI seeing through the object but allows it to be
-walked through, used for plants such as grass.
+* __physDefault – Normal physical collision, the object cannot be walked
+* through, shot through, etc.
+* __physNone – No collision, object is visible, but the player can walk straight
+* through.
+* __physProxyNoDraw – Normal physical collision but the object will not
+* actually be displayed in the engine, this is used for simpler versions of
+* meshes specifically used for physical collision called physics proxies.
+* __physNoCollide – This is used to mark the areas of an object (usually
+* vegetation) where touch bending can occur.
+* __physObstruct – Stops the AI seeing through the object but allows it to be
+* walked through, used for plants such as grass.
 For instance, if you are exporting a car your materials might be named as such:
 car__1__hull__physDefault
 car__2__wheels__physDefault
