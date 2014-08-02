@@ -34,8 +34,8 @@ libraryName__ID__materialName__physicsType
 * **physObstruct** – Stops the AI seeing through the object but allows it to be
 * walked through, used for plants such as grass.
 
-IMPORTANT:  Always use DOUBLE underscores between items.
-__ NOT _
+**IMPORTANT:**  Always use **DOUBLE** underscores between items.  
+**__ NOT _**
 
 For instance, if you are exporting a car your materials might be named as such:
 car__1__hull__physDefault
