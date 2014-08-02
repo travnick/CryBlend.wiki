@@ -1,4 +1,4 @@
-[View all Solutions...](Errors, Warnings, and Solutions)or view a solution for a specific error/warning.
+[View all Solutions...](Errors, Warnings, and Solutions) or view a solution for a specific error/warning.
 ### Errors:
 [View Solution...](Error 001)
 ![screenshot_26](https://cloud.githubusercontent.com/assets/6201009/3787205/c6af0f6e-1a07-11e4-93ae-cc58aed47f0b.png)
