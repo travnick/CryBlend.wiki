@@ -7,7 +7,7 @@
 ##### [Offline Tutorials](Offline Tutorials)
 ##### [Example Files](Example Files)
 ##### [Programs](Programs)
-##### [Errors/Warnings and Fixes](Errors/Warnings and Fixes)
+##### [Errors, Warnings and Fixes](Errors, Warnings and Fixes)
 ##### [Texture conversion to DDS](Converting-textures-to-dds)
 ### Getting Started:
 ##### [Tutorial 1: Finding the Resource Compiler](Finding the Resource Compiler)
