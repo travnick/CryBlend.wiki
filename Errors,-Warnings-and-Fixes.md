@@ -22,17 +22,11 @@ libraryName__ID__materialName__physicsType
 **materialName** - the name of your material.  
 **ID** - the number of the material (do not skip any numbers and always start on 1).  
 **physicsType** - the type of physics you want your object to have.  Choose between:
-* **physDefault** – Normal physical collision, the object cannot be walked
-* through, shot through, etc.
-* **physNone** – No collision, object is visible, but the player can walk straight
-* through.
-* **physProxyNoDraw** – Normal physical collision but the object will not
-* actually be displayed in the engine, this is used for simpler versions of
-* meshes specifically used for physical collision called physics proxies.
-* **physNoCollide** – This is used to mark the areas of an object (usually
-* vegetation) where touch bending can occur.
-* **physObstruct** – Stops the AI seeing through the object but allows it to be
-* walked through, used for plants such as grass.
+* **physDefault** – Normal physical collision, the object cannot be walked through, shot through, etc.
+* **physNone** – No collision, object is visible, but the player can walk straight through.
+* **physProxyNoDraw** – Normal physical collision but the object will not actually be displayed in the engine, this is used for simpler versions of meshes specifically used for physical collision called physics proxies.
+* **physNoCollide** – This is used to mark the areas of an object (usually vegetation) where touch bending can occur.
+* **physObstruct** – Stops the AI seeing through the object but allows it to be walked through, used for plants such as grass.
 
 **IMPORTANT:**  Always use **DOUBLE** underscores between items.  
 **__ NOT _**
