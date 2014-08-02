@@ -16,7 +16,7 @@ This leads to underweight and overweight vertices.  Underweight vertices have a 
 ![pic](https://cloud.githubusercontent.com/assets/6201009/3787203/c6ad0bba-1a07-11e4-8456-17a084b8f47a.png)
 ### Translation:
 CryEngine requires that you name all of your materials using the following convention:
-libraryName__ID__materialName__physicsType
+**libraryName__ID__materialName__physicsType**
 
 **libraryName** - the name of your CryExportNode and the object to be exported.  
 **materialName** - the name of your material.  
@@ -31,10 +31,15 @@ libraryName__ID__materialName__physicsType
 **IMPORTANT:**  Always use **DOUBLE** underscores between items.  
 **__ NOT _**
 
-For instance, if you are exporting a car your materials might be named as such:
-car__1__hull__physDefault
-car__2__wheels__physDefault
+**Exampes:**  
+car__1__hull__physDefault  
+car__2__wheels__physDefault  
 car__3__windows__physDefault
+
+house__1__walls__physDefault  
+house__2__proxy__physProxyNoDraw  
+house__3__doors__physDefault  
+house__4__windows__physDefault
 
 ### Solution:
 
