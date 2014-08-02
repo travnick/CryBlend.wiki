@@ -1,7 +1,14 @@
 ### Errors:
+This is my error!
 ![screenshot_26](https://cloud.githubusercontent.com/assets/6201009/3787205/c6af0f6e-1a07-11e4-93ae-cc58aed47f0b.png)
+
+This is my error!
 ![screenshot_27](https://cloud.githubusercontent.com/assets/6201009/3787207/c6bfcb42-1a07-11e4-974a-5c214a10ec28.png)
+
+This is my error!
 ![screenshot_28](https://cloud.githubusercontent.com/assets/6201009/3787206/c6bf2e94-1a07-11e4-8dc8-d342e37173ee.png)
+
+This is my error!
 ![screenshot_29](https://cloud.githubusercontent.com/assets/6201009/3787208/c6c2d602-1a07-11e4-9666-2c18b9081cf9.png)
 
 ### Warnings:
