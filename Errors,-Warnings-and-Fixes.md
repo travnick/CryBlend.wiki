@@ -31,7 +31,8 @@ CryEngine requires that you name all of your materials using the following conve
 * **physNoCollide** – This is used to mark the areas of an object (usually vegetation) where touch bending can occur.
 * **physObstruct** – Stops the AI seeing through the object but allows it to be walked through, used for plants such as grass.
 
-**IMPORTANT:**  Always use **DOUBLE** underscores between items.  
+### Very Important:
+Always use **DOUBLE** underscores between items.  
 **__ NOT _**
 
 ### Examples:
