@@ -68,12 +68,6 @@ You haven't yet added your object to a CryExportNode!  A CryExportNode is a way 
 ![pic](https://cloud.githubusercontent.com/assets/6201009/3787306/8397ba44-1a0e-11e4-9013-90f5166422db.png)
 
 ### Warning:
-![pic](https://cloud.githubusercontent.com/assets/6201009/3787206/c6bf2e94-1a07-11e4-8dc8-d342e37173ee.png)
-### Translation:
-xxx
-### Solution:
-
-### Warning:
 ![pic](https://cloud.githubusercontent.com/assets/6201009/3787208/c6c2d602-1a07-11e4-9666-2c18b9081cf9.png)
 ### Translation:
 xxx
@@ -96,3 +90,8 @@ xxx
 ![pic](https://cloud.githubusercontent.com/assets/6201009/3787379/c27fbffe-1a13-11e4-877f-eddbdcd0615b.png)
 ![pic](https://cloud.githubusercontent.com/assets/6201009/3787378/c27f8a20-1a13-11e4-91ea-a9ce0ba802e2.png)
 ![pic](https://cloud.githubusercontent.com/assets/6201009/3787380/c280b148-1a13-11e4-9425-a0abbe3fdba6.png)
+
+### Warning:
+![pic](https://cloud.githubusercontent.com/assets/6201009/3787206/c6bf2e94-1a07-11e4-8dc8-d342e37173ee.png)
+### Translation:
+This is a general "something went wrong" error.  It is usually accompanied by one of the errors/warnings addressed above.
