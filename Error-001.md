@@ -1,4 +1,3 @@
-### Error:
 ![pic](https://cloud.githubusercontent.com/assets/6201009/3787205/c6af0f6e-1a07-11e4-93ae-cc58aed47f0b.png)
 ### Translation:
 Degenerate faces are faces in which 3 or more vertices of a face lie along the same line. Degenerate faces have zero area because the area cannot be calculated for the face.  CryEngine does not like degenerate faces and will generate this error if any are present.
