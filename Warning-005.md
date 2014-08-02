@@ -1,4 +1,3 @@
-### Warning:
 ![pic](https://cloud.githubusercontent.com/assets/6201009/3787203/c6ad0bba-1a07-11e4-8456-17a084b8f47a.png)
 ### Translation:
 CryEngine requires that you name all of your materials using the following convention:
