@@ -22,17 +22,21 @@ libraryName__ID__materialName__physicsType
 **materialName** - the name of your material.  
 **ID** - the number of the material (do not skip any numbers and always start on 1).  
 **physicsType** - the type of physics you want your object to have.  Choose between:
-* __physDefault – Normal physical collision, the object cannot be walked
+* **physDefault** – Normal physical collision, the object cannot be walked
 * through, shot through, etc.
-* __physNone – No collision, object is visible, but the player can walk straight
+* **physNone** – No collision, object is visible, but the player can walk straight
 * through.
-* __physProxyNoDraw – Normal physical collision but the object will not
+* **physProxyNoDraw** – Normal physical collision but the object will not
 * actually be displayed in the engine, this is used for simpler versions of
 * meshes specifically used for physical collision called physics proxies.
-* __physNoCollide – This is used to mark the areas of an object (usually
+* **physNoCollide** – This is used to mark the areas of an object (usually
 * vegetation) where touch bending can occur.
-* __physObstruct – Stops the AI seeing through the object but allows it to be
+* **physObstruct** – Stops the AI seeing through the object but allows it to be
 * walked through, used for plants such as grass.
+
+IMPORTANT:  Always use DOUBLE underscores between items.
+__ NOT _
+
 For instance, if you are exporting a car your materials might be named as such:
 car__1__hull__physDefault
 car__2__wheels__physDefault
