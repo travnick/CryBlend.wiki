@@ -1,32 +1,61 @@
 ![pic](https://cloud.githubusercontent.com/assets/6201009/3787201/c6aa884a-1a07-11e4-8496-dd66a2025923.png)
+### Explanation:
+xxx
 ### Solution:
 ![pic](https://cloud.githubusercontent.com/assets/6201009/3787282/6da196ac-1a0d-11e4-98a2-94397d23c2ef.png)
 ![pic](https://cloud.githubusercontent.com/assets/6201009/3787285/6da67b0e-1a0d-11e4-9efb-881a17145914.png)
 
 ![pic](https://cloud.githubusercontent.com/assets/6201009/3787202/c6ac9978-1a07-11e4-8e46-7fd4fcb74816.png)
+### Explanation:
+xxx
+### Solution:
 ![pic](https://cloud.githubusercontent.com/assets/6201009/3787286/6da6defa-1a0d-11e4-9fa6-c21c7a37c6aa.png)
 
 ![pic](https://cloud.githubusercontent.com/assets/6201009/3787203/c6ad0bba-1a07-11e4-8456-17a084b8f47a.png)
+### Explanation:
+xxx
+### Solution:
 
 ![pic](https://cloud.githubusercontent.com/assets/6201009/3787204/c6ae0b0a-1a07-11e4-8b0b-33c42d7b9873.png)
+### Explanation:
+xxx
+### Solution:
 
 ![pic](https://cloud.githubusercontent.com/assets/6201009/3787205/c6af0f6e-1a07-11e4-93ae-cc58aed47f0b.png)
+### Explanation:
+xxx
+### Solution:
 ![pic](https://cloud.githubusercontent.com/assets/6201009/3787283/6da1f944-1a0d-11e4-85be-dc2bb627d33c.png)
 ![pic](https://cloud.githubusercontent.com/assets/6201009/3787284/6da3186a-1a0d-11e4-8d94-891fdd6ee8a0.png)
 
 ![pic](https://cloud.githubusercontent.com/assets/6201009/3787207/c6bfcb42-1a07-11e4-974a-5c214a10ec28.png)
+### Explanation:
+xxx
+### Solution:
 ![pic](https://cloud.githubusercontent.com/assets/6201009/3787305/83979960-1a0e-11e4-8977-79fd46cc347e.png)
 ![pic](https://cloud.githubusercontent.com/assets/6201009/3787306/8397ba44-1a0e-11e4-9013-90f5166422db.png)
 
 ![pic](https://cloud.githubusercontent.com/assets/6201009/3787206/c6bf2e94-1a07-11e4-8dc8-d342e37173ee.png)
+### Explanation:
+xxx
+### Solution:
 
 ![pic](https://cloud.githubusercontent.com/assets/6201009/3787208/c6c2d602-1a07-11e4-9666-2c18b9081cf9.png)
+### Explanation:
+xxx
+### Solution:
 ![pic](https://cloud.githubusercontent.com/assets/6201009/3787342/5f0c70e0-1a11-11e4-9ca1-44fe2cf9fd92.png)
 
 ![pic](https://cloud.githubusercontent.com/assets/6201009/3787210/c6c36c2a-1a07-11e4-99c9-eb977f3a8ed9.png)
+### Explanation:
+xxx
+### Solution:
 ![pic](https://cloud.githubusercontent.com/assets/6201009/3787350/f5ba12a4-1a11-11e4-88f1-a938a3484e36.png)
 
 ![pic](https://cloud.githubusercontent.com/assets/6201009/3787209/c6c35b0e-1a07-11e4-8669-afbe0a9884ff.png)
+### Explanation:
+xxx
+### Solution:
 ![pic](https://cloud.githubusercontent.com/assets/6201009/3787377/c27d0a98-1a13-11e4-82c9-2303bdc7c091.png)
 ![pic](https://cloud.githubusercontent.com/assets/6201009/3787379/c27fbffe-1a13-11e4-877f-eddbdcd0615b.png)
 ![pic](https://cloud.githubusercontent.com/assets/6201009/3787378/c27f8a20-1a13-11e4-91ea-a9ce0ba802e2.png)
