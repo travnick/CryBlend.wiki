@@ -18,10 +18,10 @@ This leads to underweight and overweight vertices.  Underweight vertices have a 
 CryEngine requires that you name all of your materials using the following convention:
 libraryName__ID__materialName__physicsType
 
-**libraryName** is equivalent to the name of your CryExportNode and defines the object to be exported.  
-**materialName** defines the name of your material or a subpart of the object to be exported.  
-**ID** defines the number of the material (make sure not to skip any numbers and always start on 1).  
-**physicsType** defines the type of physics you want your object to have.  Choose between:
+**libraryName** - the name of your CryExportNode and the object to be exported.  
+**materialName** - the name of your material.
+**ID** - the number of the material (do not skip any numbers and always start on 1).  
+**physicsType** - the type of physics you want your object to have.  Choose between:
 * __physDefault – Normal physical collision, the object cannot be walked
 * through, shot through, etc.
 * __physNone – No collision, object is visible, but the player can walk straight
