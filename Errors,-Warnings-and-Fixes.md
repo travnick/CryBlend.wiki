@@ -31,7 +31,7 @@ CryEngine requires that you name all of your materials using the following conve
 **IMPORTANT:**  Always use **DOUBLE** underscores between items.  
 **__ NOT _**
 
-**Exampes:**  
+### Examples:
 car__1__hull__physDefault  
 car__2__wheels__physDefault  
 car__3__windows__physDefault
@@ -40,8 +40,6 @@ house__1__walls__physDefault
 house__2__proxy__physProxyNoDraw  
 house__3__doors__physDefault  
 house__4__windows__physDefault
-
-### Solution:
 
 ![pic](https://cloud.githubusercontent.com/assets/6201009/3787204/c6ae0b0a-1a07-11e4-8b0b-33c42d7b9873.png)
 ### Translation:
