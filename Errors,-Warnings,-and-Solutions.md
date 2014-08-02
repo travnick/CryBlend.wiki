@@ -16,6 +16,23 @@ This leads to underweight and overweight vertices.  Underweight vertices have a 
 ![pic](https://cloud.githubusercontent.com/assets/6201009/3787286/6da6defa-1a0d-11e4-9fa6-c21c7a37c6aa.png)
 
 ### Warning:
+![pic](https://cloud.githubusercontent.com/assets/6201009/3787210/c6c36c2a-1a07-11e4-99c9-eb977f3a8ed9.png)
+### Translation:
+You haven't yet added fakebones to your skeleton.  Do this and you should be all set.
+### Solution:
+![pic](https://cloud.githubusercontent.com/assets/6201009/3787350/f5ba12a4-1a11-11e4-88f1-a938a3484e36.png)
+
+### Warning:
+![pic](https://cloud.githubusercontent.com/assets/6201009/3787209/c6c35b0e-1a07-11e4-8669-afbe0a9884ff.png)
+### Translation:
+Your character has weightless vertices.  Weightless vertices are vertices that have weights of 0, usually created when automatic weighting fails produce the desired effect for all vertices or when overlooked during manual weight painting.  They are a bit tricky to detect but here is solution that is very easy and comprehensive...
+### Solution:
+![pic](https://cloud.githubusercontent.com/assets/6201009/3787377/c27d0a98-1a13-11e4-82c9-2303bdc7c091.png)
+![pic](https://cloud.githubusercontent.com/assets/6201009/3787379/c27fbffe-1a13-11e4-877f-eddbdcd0615b.png)
+![pic](https://cloud.githubusercontent.com/assets/6201009/3787378/c27f8a20-1a13-11e4-91ea-a9ce0ba802e2.png)
+![pic](https://cloud.githubusercontent.com/assets/6201009/3787380/c280b148-1a13-11e4-9425-a0abbe3fdba6.png)
+
+### Warning:
 ![pic](https://cloud.githubusercontent.com/assets/6201009/3787203/c6ad0bba-1a07-11e4-8456-17a084b8f47a.png)
 ### Translation:
 CryEngine requires that you name all of your materials using the following convention:
@@ -68,30 +85,13 @@ You haven't yet added your object to a CryExportNode!  A CryExportNode is a way 
 ![pic](https://cloud.githubusercontent.com/assets/6201009/3787306/8397ba44-1a0e-11e4-9013-90f5166422db.png)
 
 ### Error:
+![pic](https://cloud.githubusercontent.com/assets/6201009/3787206/c6bf2e94-1a07-11e4-8dc8-d342e37173ee.png)
+### Translation:
+This is a general "something went wrong" error.  It is usually accompanied by one of the errors/warnings addressed in adjacent pages.
+
+### Error:
 ![pic](https://cloud.githubusercontent.com/assets/6201009/3787208/c6c2d602-1a07-11e4-9666-2c18b9081cf9.png)
 ### Translation:
 This is a CryBlend error that should be fixed in future releases.  Until then, only use the characters highlighted on the keyboard below.  **ONLY USE** letters, numbers, and underscores.  **DO NOT** use special characters of any kind in your bone names, object names, material names, or animation names **EXCEPT** underscores.
 
 ![pic](https://cloud.githubusercontent.com/assets/6201009/3787342/5f0c70e0-1a11-11e4-9ca1-44fe2cf9fd92.png)
-
-### Warning:
-![pic](https://cloud.githubusercontent.com/assets/6201009/3787210/c6c36c2a-1a07-11e4-99c9-eb977f3a8ed9.png)
-### Translation:
-You haven't yet added fakebones to your skeleton.  Do this and you should be all set.
-### Solution:
-![pic](https://cloud.githubusercontent.com/assets/6201009/3787350/f5ba12a4-1a11-11e4-88f1-a938a3484e36.png)
-
-### Warning:
-![pic](https://cloud.githubusercontent.com/assets/6201009/3787209/c6c35b0e-1a07-11e4-8669-afbe0a9884ff.png)
-### Translation:
-Your character has weightless vertices.  Weightless vertices are vertices that have weights of 0, usually created when automatic weighting fails produce the desired effect for all vertices or when overlooked during manual weight painting.  They are a bit tricky to detect but here is solution that is very easy and comprehensive...
-### Solution:
-![pic](https://cloud.githubusercontent.com/assets/6201009/3787377/c27d0a98-1a13-11e4-82c9-2303bdc7c091.png)
-![pic](https://cloud.githubusercontent.com/assets/6201009/3787379/c27fbffe-1a13-11e4-877f-eddbdcd0615b.png)
-![pic](https://cloud.githubusercontent.com/assets/6201009/3787378/c27f8a20-1a13-11e4-91ea-a9ce0ba802e2.png)
-![pic](https://cloud.githubusercontent.com/assets/6201009/3787380/c280b148-1a13-11e4-9425-a0abbe3fdba6.png)
-
-### Error:
-![pic](https://cloud.githubusercontent.com/assets/6201009/3787206/c6bf2e94-1a07-11e4-8dc8-d342e37173ee.png)
-### Translation:
-This is a general "something went wrong" error.  It is usually accompanied by one of the errors/warnings addressed above.
