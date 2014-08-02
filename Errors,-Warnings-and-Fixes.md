@@ -1,3 +1,4 @@
+### Warning:
 ![pic](https://cloud.githubusercontent.com/assets/6201009/3787201/c6aa884a-1a07-11e4-8496-dd66a2025923.png)
 ### Translation:
 Each bone in a skeleton points to one vertex group.  The vertex groups hold weight data for all the vertices in the mesh and tell Blender how much influence each bone has over its effected vertices.  Vertices can belong to several vertex groups at a time.  CryEngine does not like it when vertices belong to more than 4 vertex groups, thus generating this warning.
@@ -5,6 +6,7 @@ Each bone in a skeleton points to one vertex group.  The vertex groups hold weig
 ![pic](https://cloud.githubusercontent.com/assets/6201009/3787282/6da196ac-1a0d-11e4-98a2-94397d23c2ef.png)
 ![pic](https://cloud.githubusercontent.com/assets/6201009/3787285/6da67b0e-1a0d-11e4-9efb-881a17145914.png)
 
+### Warning:
 ![pic](https://cloud.githubusercontent.com/assets/6201009/3787202/c6ac9978-1a07-11e4-8e46-7fd4fcb74816.png)
 ### Translation:
 A single vertex can be influenced by multiple bones at the same time.  Therefore a vertex may have several partial weights, where the weight is between 0 and 1 and determines what fraction of influence the bone has over it.  It only makes sense that the sum of the partial weights must equal 1 (or 100%).  Blender, however, does not restrict this, allowing for the possibility of 1.5 as a total weight.
@@ -13,6 +15,7 @@ This leads to underweight and overweight vertices.  Underweight vertices have a 
 ### Solution:
 ![pic](https://cloud.githubusercontent.com/assets/6201009/3787286/6da6defa-1a0d-11e4-9fa6-c21c7a37c6aa.png)
 
+### Warning:
 ![pic](https://cloud.githubusercontent.com/assets/6201009/3787203/c6ad0bba-1a07-11e4-8456-17a084b8f47a.png)
 ### Translation:
 CryEngine requires that you name all of your materials using the following convention:
@@ -41,11 +44,13 @@ house__2__proxy__physProxyNoDraw
 house__3__doors__physDefault  
 house__4__windows__physDefault
 
+### Warning:
 ![pic](https://cloud.githubusercontent.com/assets/6201009/3787204/c6ae0b0a-1a07-11e4-8b0b-33c42d7b9873.png)
 ### Translation:
 xxx
 ### Solution:
 
+### Warning:
 ![pic](https://cloud.githubusercontent.com/assets/6201009/3787205/c6af0f6e-1a07-11e4-93ae-cc58aed47f0b.png)
 ### Translation:
 xxx
@@ -53,6 +58,7 @@ xxx
 ![pic](https://cloud.githubusercontent.com/assets/6201009/3787283/6da1f944-1a0d-11e4-85be-dc2bb627d33c.png)
 ![pic](https://cloud.githubusercontent.com/assets/6201009/3787284/6da3186a-1a0d-11e4-8d94-891fdd6ee8a0.png)
 
+### Warning:
 ![pic](https://cloud.githubusercontent.com/assets/6201009/3787207/c6bfcb42-1a07-11e4-974a-5c214a10ec28.png)
 ### Translation:
 xxx
@@ -60,23 +66,27 @@ xxx
 ![pic](https://cloud.githubusercontent.com/assets/6201009/3787305/83979960-1a0e-11e4-8977-79fd46cc347e.png)
 ![pic](https://cloud.githubusercontent.com/assets/6201009/3787306/8397ba44-1a0e-11e4-9013-90f5166422db.png)
 
+### Warning:
 ![pic](https://cloud.githubusercontent.com/assets/6201009/3787206/c6bf2e94-1a07-11e4-8dc8-d342e37173ee.png)
 ### Translation:
 xxx
 ### Solution:
 
+### Warning:
 ![pic](https://cloud.githubusercontent.com/assets/6201009/3787208/c6c2d602-1a07-11e4-9666-2c18b9081cf9.png)
 ### Translation:
 xxx
 ### Solution:
 ![pic](https://cloud.githubusercontent.com/assets/6201009/3787342/5f0c70e0-1a11-11e4-9ca1-44fe2cf9fd92.png)
 
+### Warning:
 ![pic](https://cloud.githubusercontent.com/assets/6201009/3787210/c6c36c2a-1a07-11e4-99c9-eb977f3a8ed9.png)
 ### Translation:
 xxx
 ### Solution:
 ![pic](https://cloud.githubusercontent.com/assets/6201009/3787350/f5ba12a4-1a11-11e4-88f1-a938a3484e36.png)
 
+### Warning:
 ![pic](https://cloud.githubusercontent.com/assets/6201009/3787209/c6c35b0e-1a07-11e4-8669-afbe0a9884ff.png)
 ### Translation:
 xxx
