@@ -34,7 +34,7 @@ CryEngine requires that you name all of your materials using the following conve
 ### Important:
 Always use **DOUBLE** underscores between items.
 
-**USE __ NOT _**
+**USE** __ **NOT** _
 
 ### Examples:
 car__1__hull__physDefault  
