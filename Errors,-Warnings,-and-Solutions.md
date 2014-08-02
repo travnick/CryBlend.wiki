@@ -1,4 +1,7 @@
 ### Warnings:
+
+***
+
 ![pic](https://cloud.githubusercontent.com/assets/6201009/3787201/c6aa884a-1a07-11e4-8496-dd66a2025923.png)
 ### Translation:
 Each bone in a skeleton points to one vertex group.  The vertex groups hold weight data for all the vertices in the mesh and tell Blender how much influence each bone has over its effected vertices.  Vertices can belong to several vertex groups at a time.  CryEngine does not like it when vertices belong to more than 4 vertex groups, thus generating this warning.
@@ -76,6 +79,9 @@ Your object is missing a material.  Add one and you should be ready to go.
 ***
 
 ### Errors:
+
+***
+
 ![pic](https://cloud.githubusercontent.com/assets/6201009/3787205/c6af0f6e-1a07-11e4-93ae-cc58aed47f0b.png)
 ### Translation:
 Degenerate faces are faces in which 3 or more vertices of a face lie along the same line. Degenerate faces have zero area because the area cannot be calculated for the face.  CryEngine does not like degenerate faces and will generate this error if any are present.
