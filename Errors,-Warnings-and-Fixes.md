@@ -19,7 +19,7 @@ CryEngine requires that you name all of your materials using the following conve
 libraryName__ID__materialName__physicsType
 
 **libraryName** - the name of your CryExportNode and the object to be exported.  
-**materialName** - the name of your material.
+**materialName** - the name of your material.  
 **ID** - the number of the material (do not skip any numbers and always start on 1).  
 **physicsType** - the type of physics you want your object to have.  Choose between:
 * __physDefault – Normal physical collision, the object cannot be walked
