@@ -32,7 +32,8 @@ CryEngine requires that you name all of your materials using the following conve
 * **physObstruct** – Stops the AI seeing through the object but allows it to be walked through, used for plants such as grass.
 
 ### Important:
-Always use **DOUBLE** underscores between items.  
+Always use **DOUBLE** underscores between items.
+
 **USE __ NOT _**
 
 ### Examples:
