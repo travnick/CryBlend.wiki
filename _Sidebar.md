@@ -1,7 +1,7 @@
-* CryBlend:
- * [What is CryBlend?](CryBlend)
- * [Meet the Team](https://github.com/travnick/CryBlend/wiki/Meet-the-Team)
- * [Compatibility](Compatibility)
+* **CryBlend:**
+ * **[What is CryBlend?](CryBlend)**
+ * **[Meet the Team](https://github.com/travnick/CryBlend/wiki/Meet-the-Team)**
+ * **[Compatibility](Compatibility)**
 * Resources:
  * [Offline Tutorials](Offline Tutorials)
  * [Example Files](Example Files)
