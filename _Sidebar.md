@@ -19,8 +19,8 @@
  * [Deformable Object](Exporting a Deformable Object)
  * [Touch-Bendable Object](Exporting a Touch-Bendable Object)
 * Animated Geometries:
- * [Rigid Body Animation](Exporting a Hard Body Animated Geometry) - In Progress
- * [Simple Character](Exporting a Simple Character) - In Progress
- * [Complicating a Simple Character](Complicating a Simple Character) - In Progress
- * [Human Biped](Deprecated.) - Deprecated
- * [FPS](https://github.com/travnick/CryBlend/wiki/Tutorial-2:--Exporting-an-FPS) - In Progress
+ * [Rigid Body Animation](Exporting a Hard Body Animated Geometry)
+ * [Simple Character](Exporting a Simple Character)
+ * [Complicating a Simple Character](Complicating a Simple Character)
+ * [Human Biped](Deprecated.)
+ * [FPS](https://github.com/travnick/CryBlend/wiki/Tutorial-2:--Exporting-an-FPS)
