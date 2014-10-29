@@ -1,6 +1,6 @@
 * **CryBlend:**
- * **[Home](Home)**
- * **[What is CryBlend?](CryBlend)**
+ * **[Home](CryBlend)**
+ * **[What is CryBlend?](What is CryBlend?)**
  * **[Meet the Team](https://github.com/travnick/CryBlend/wiki/Meet-the-Team)**
  * **[Compatibility](Compatibility)**
 * **Resources:**
