@@ -4,6 +4,6 @@ CryBlend is a CryEngine3 Utility and Exporter for Blender, available for downloa
 
 Want to help improve CryBlend? Don't hesitate to drop us a PM, report an issue or request a feature on [GitHub.](https://github.com/travnick/CryBlend/issues?state=open)  We are looking for anyone with experience in python programming or who is interested in learning.
 
-# Updates
+##  Updates
 
 * The CHR pipeline has been repaired for CryEngine versions 3.5 and 3.6.  These changes and others will be included in the next release CryBlend v5.0.
