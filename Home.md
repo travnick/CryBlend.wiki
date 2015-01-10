@@ -6,4 +6,4 @@ Want to help improve CryBlend? Don't hesitate to drop us a PM, report an issue o
 
 ### News:
 * CryBlend v5.0 released!
-* The CHR pipeline has been repaired for CryEngine versions 3.5+.
+* The character pipeline has been repaired for CryEngine versions 3.5+.
