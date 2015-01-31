@@ -26,4 +26,5 @@
  * **[Human Biped](Deprecated.)**
  * **[FPS](https://github.com/travnick/CryBlend/wiki/Tutorial-2:--Exporting-an-FPS)**
 * **Developer Resources:**
+ * **[References](References)**
  * **[Blender Icons](Blender Icons)**
