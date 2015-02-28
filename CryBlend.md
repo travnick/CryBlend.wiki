@@ -7,15 +7,15 @@ A common inconvenience for many aspiring game designers and 3D artists is that 3
 ### Features:
 
 **Static Geometry:**
-* Static geometry
-* LOD object
-* Pre-broken breakabes
-* Jointed breakables
-* Deformable objects
-* Pickable objects
-* Touch-Bendable geometry
-* Cloth
-* Physics proxies
+* Static geometry (.cgf)
+* LOD object (.cgf)
+* Pre-broken breakabe (.cgf)
+* Jointed breakable (.cgf)
+* Deformable object (.cgf)
+* Pickable object (.cgf)
+* Touch-Bendable geometry (.cgf)
+* Cloth (.cgf)
+* Physics proxies (.cgf)
 
 **Hard Body Animation:**
 * Hard body animated geometry (.cga)
