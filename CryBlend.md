@@ -6,7 +6,7 @@ A common inconvenience for many aspiring game designers and 3D artists is that 3
 
 ### Features:
 
-Static Geometry:
+**Static Geometry:**
 * Static geometry
 * LOD object
 * Pre-broken breakabes
@@ -17,12 +17,12 @@ Static Geometry:
 * Cloth
 * Physics proxies
 
-Hard Body Animation:
+**Hard Body Animation:**
 * Hard body animated geometry (.cga)
 * Vehicles (.cga)
 * Hard body animation (.anm)
 
-Characters:
+**Characters:**
 * Characters (.chr)
 * Character Cloth (.chr)
 * Rope (.chr)
@@ -30,13 +30,13 @@ Characters:
 * Character animation (.caf)
 * Character physics
 
-Materials/Texturing:
+**Materials/Texturing:**
 * Materials (.mtl)
 * Textures (.tif -> .dds)
 * Vertex alpha
 * Vertex colors
 
-Others:
+**Others:**
 * IK export
 * Ground alignment
 * Script generation (.cdf and .chrparams)
