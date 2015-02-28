@@ -8,14 +8,17 @@ A common inconvenience for many aspiring game designers and 3D artists is that 3
 ![pic](https://cloud.githubusercontent.com/assets/6201009/3319254/6579bb38-f71e-11e3-9374-353bb2ce7c21.png)
 
 ### To do:
-* User Manual
-* Exporting the position of the root bone for animation (not certain this is needed yet...).
-* Morph animation
-* Scale animation
-* More Tutorials
-* Interpreting bone parenting as full weighting.
-* Reduce exporting time.
-* Removing the need for fakebones.
+* Update user manual
+* Create an official CryBlend website
+* Create new and updated video tutorials
+* Morph targets and morph animation
+* Smart object export
+* Particle sprite sheet generation
+* Scale animation (not possible for bones...but for geometry?)
+* Reduce exporting time (specifically in exporting of polylists)
+* Completely remove fakebones from CryBlend code
+* Update Add SDK Skeleton tool with most recent rig
+* Completely automate material naming
 
 ### User Manual
 
