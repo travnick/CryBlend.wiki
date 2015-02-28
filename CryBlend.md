@@ -8,11 +8,11 @@ A common inconvenience for many aspiring game designers and 3D artists is that 3
 
 **Static Geometry:**
 * Static geometry (.cgf)
-* LOD object (.cgf)
-* Pre-broken breakabe (.cgf)
-* Jointed breakable (.cgf)
-* Deformable object (.cgf)
-* Pickable object (.cgf)
+* LOD objects (.cgf)
+* Pre-broken breakabes (.cgf)
+* Jointed breakables (.cgf)
+* Deformable objects (.cgf)
+* Pickable objects (.cgf)
 * Touch-Bendable geometry (.cgf)
 * Cloth (.cgf)
 * Physics proxies (.cgf)
