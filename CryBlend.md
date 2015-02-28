@@ -5,7 +5,32 @@ CryEngine, a game engine founded in 1999 in Germany, recently announced the rele
 A common inconvenience for many aspiring game designers and 3D artists is that 3ds Max and Maya are expensive, making it difficult to pursue their interests in game creation.  One alternative, which is also open source, is Blender.  Blender is completely free and operates on a GNU General Public License, making 3D asset creation for game design more approachable and tangible for individuals who cannot afford the lofty prices of 3ds Max and Maya software.  On October 31, 2013, a team was assembled to continue the development of a program founded by Angelo J. Miner to facilitate the flow of assets from Blender to CryEngine 3.  The program was named CryBlend for bridging the gap between Blender and CryEngine.  For the first time in the history of CryEngine, people could create and export assets for free from Blender.
 
 ### Features:
-![pic](https://cloud.githubusercontent.com/assets/6201009/3319254/6579bb38-f71e-11e3-9374-353bb2ce7c21.png)
+* Static geometry (.cgf)
+* LOD object (.cgf)
+* Pre-broken breakabes (.cgf)
+* Jointed breakables (.cgf)
+* Deformable objects (.cgf)
+* Pickable objects (.cgf)
+* Touch-Bendable geometry (.cgf)
+* Cloth (.cgf)
+* Physics proxies (.cgf)
+* Hard body animated geometry (.cga)
+* Vehicles (.cga)
+* Hard body animation (.anm)
+* Characters (.chr)
+* Character Cloth (.chr)
+* Rope (.chr)
+* Skinned rendermesh (.skin)
+* Character animation (.caf)
+* Materials (.mtl)
+* Textures (.tif -> .dds)
+* IK export
+* Ground alignment
+* Script generation (.cdf and .chrparams)
+* Vertex alpha
+* Vertex colors
+* Character physics
+
 
 ### To do:
 * Update user manual
