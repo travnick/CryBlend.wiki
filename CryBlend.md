@@ -32,7 +32,7 @@ A common inconvenience for many aspiring game designers and 3D artists is that 3
 
 **Materials/Texturing:**
 * Materials (.mtl)
-* Textures (.tif -> .dds)
+* Textures (.tif > .dds)
 * Vertex alpha
 * Vertex colors
 
