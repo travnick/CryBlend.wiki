@@ -1,3 +1,42 @@
-This page contains the updated features list for CryBlend.  It addresses what works and what doesn't with each of the listed versions of CryEngine.  This applies to the latest version of CryBlend v4.13.
+## CryBlend v5.0+
 
-![pic](https://cloud.githubusercontent.com/assets/6201009/3319254/6579bb38-f71e-11e3-9374-353bb2ce7c21.png)
+### Required Software:
+* Blender 2.7+
+* CryENGINE 3.5+
+
+### Features:
+
+**Static Geometry:**
+* Static geometry (.cgf)
+* LOD objects (.cgf)
+* Pre-broken breakabes (.cgf)
+* Jointed breakables (.cgf)
+* Deformable objects (.cgf)
+* Pickable objects (.cgf)
+* Touch-Bendable geometry (.cgf)
+* Cloth (.cgf)
+* Physics proxies (.cgf)
+
+**Hard Body Animation:**
+* Hard body animated geometry (.cga)
+* Vehicles (.cga)
+* Hard body animation (.anm)
+
+**Characters:**
+* Characters (.chr)
+* Character Cloth (.chr)
+* Rope (.chr)
+* Skinned rendermesh (.skin)
+* Character animation (.caf)
+* Character physics
+
+**Materials/Texturing:**
+* Materials (.mtl)
+* Textures (.tif + .dds)
+* Vertex alpha
+* Vertex colors
+
+**Others:**
+* IK export
+* Ground alignment
+* Script generation (.cdf and .chrparams)
