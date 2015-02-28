@@ -1,4 +1,4 @@
-## CryBlend v5.0+
+Applies to CryBlend v5.0+
 
 ### Required Software:
 * Blender 2.7+
