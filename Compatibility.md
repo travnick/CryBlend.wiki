@@ -1,8 +1,8 @@
 Applies to CryBlend v5.0+
 
 ### Required Software:
-* Blender 2.7+
-* CryENGINE 3.5+
+* Blender v2.7+
+* CryENGINE v3.5+
 
 ### Features:
 
