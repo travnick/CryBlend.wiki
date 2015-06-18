@@ -1,4 +1,5 @@
 ### General
+* [code rules](Code-rules)
 * [repository rules](repository-rules)
 * [version number rules](version-rules)
 
