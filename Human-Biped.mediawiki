@@ -7,11 +7,8 @@ In this tutorial we will prepare a human biped skeleton with physics proxies and
 * Cryblend 5.2
 * Cryengine 5
 
-TODO: Separate ragdoll skeleton
+Check the video tutorial by clicking the image below.
 
-# Preparing a skeleton
-... _Coming soon_ ...
-# Adding physics proxies
-... _Coming soon_ ...
-# Adding joint constraints
-... _Coming soon_ ...
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=Qcr5hZ6EmBI
+" target="_blank"><img src="http://img.youtube.com/vi/Qcr5hZ6EmBI/0.jpg" 
+alt="Tutorial" width="240" height="180" border="10" /></a>
