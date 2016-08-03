@@ -23,7 +23,7 @@
  * **[Rigid Body Animation](Exporting a Hard Body Animated Geometry)**
  * **[Simple Character](Exporting a Simple Character)**
  * **[Complicating a Simple Character](Complicating a Simple Character)**
- * **[Human Biped](Deprecated.)**
+ * **[Human Biped](https://github.com/travnick/CryBlend/wiki/Human-Biped)**
  * **[FPS](https://github.com/travnick/CryBlend/wiki/Tutorial-2:--Exporting-an-FPS)**
 * **Developer Resources:**
  * **[References](References)**
