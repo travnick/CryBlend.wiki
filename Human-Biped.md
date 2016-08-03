@@ -5,6 +5,7 @@ In this tutorial we will prepare a human biped skeleton with physics proxies and
 * This tutorial is made with Blender 2.77
 * Rigify blender addon
 * Cryblend 5.2
+* Cryengine 5
 
 TODO: Separate ragdoll skeleton
 
